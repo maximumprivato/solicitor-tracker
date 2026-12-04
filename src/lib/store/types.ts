@@ -56,6 +56,8 @@ export interface StoreState extends Snapshot {
   email: string | null;
   saveStatus: SaveStatus;
   lastSavedAt: string | null;
+  /** Last error from the server, shown in Settings to help fix sync problems */
+  syncError: string | null;
   /** Guest data waiting for the user to decide whether to import it after sign-in */
   pendingImport: Snapshot | null;
 }

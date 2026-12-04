@@ -72,7 +72,7 @@ export class ProgressStore {
     this.detachRemote();
     this.queue = emptyQueue();
     const snap = local.readGuest();
-    this.set({ ...snap, hydrated: true, mode: 'guest', userId: null, email: null, saveStatus: 'local', lastSavedAt: null, pendingImport: null });
+    this.set({ ...snap, hydrated: true, mode: 'guest', userId: null, email: null, saveStatus: 'local', lastSavedAt: null, syncError: null, pendingImport: null });
   }
 
   /** Show the cached account state instantly (before the session is confirmed). */
@@ -233,10 +233,10 @@ export class ProgressStore {
       const items = q.items.map((id) => this.state.checklist[id]).filter((i): i is ChecklistItem => Boolean(i));
       if (items.length) await remote.upsertItems(items);
       if (q.profile) await remote.upsertProfile(this.state.profile);
-      this.set({ saveStatus: queueIsEmpty(this.queue) ? 'saved' : 'saving', lastSavedAt: now() });
-    } catch {
+      this.set({ saveStatus: queueIsEmpty(this.queue) ? 'saved' : 'saving', lastSavedAt: now(), syncError: null });
+    } catch (err) {
       this.queue = mergeQueues(q, this.queue);
-      this.set({ saveStatus: isOnline() ? 'error' : 'offline' });
+      this.set({ saveStatus: isOnline() ? 'error' : 'offline', syncError: err instanceof Error ? err.message : String(err) });
       if (this.flushTimer) clearTimeout(this.flushTimer);
       this.flushTimer = setTimeout(() => void this.flush(), RETRY_DELAY_MS);
     } finally {

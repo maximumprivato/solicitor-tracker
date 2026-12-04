@@ -69,8 +69,8 @@ function rowToProfile(r: ProfileRow): Profile {
   };
 }
 
-function check(error: { message: string } | null): void {
-  if (error) throw new Error(error.message);
+function check(error: { message: string; code?: string; hint?: string | null } | null): void {
+  if (error) throw new Error([error.code, error.message, error.hint].filter(Boolean).join(' · '));
 }
 
 export function createRemote(sb: TypedClient, userId: string): RemoteAdapter {

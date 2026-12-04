@@ -84,6 +84,14 @@ export function Settings() {
             <p>
               Signed in as <strong>{state.email ?? 'your account'}</strong>. Your progress syncs across devices.
             </p>
+            {state.syncError && (
+              <div role="alert" className="rounded-lg border-l-[3px] border-danger bg-danger-tint p-3 text-[15px]">
+                <p className="font-semibold text-danger">Syncing isn&apos;t working yet. Your changes are safe on this device.</p>
+                <p className="mt-1 break-words">
+                  Server said: <code className="text-[13px]">{state.syncError}</code>
+                </p>
+              </div>
+            )}
             <div className="flex flex-wrap gap-2">
               <Button variant="outline" onClick={() => void signOut()}>
                 <LogOut aria-hidden />

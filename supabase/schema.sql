@@ -120,6 +120,11 @@ create policy "own profile" on public.profile
   for all to authenticated
   using (user_id = auth.uid()) with check (user_id = auth.uid());
 
+-- Signed-in users may use the tables (RLS above still limits them to their own
+-- rows). Newer Supabase projects don't always grant this automatically.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.applications, public.checklist_items, public.profile to authenticated;
+
 -- No grants to the anon role on the tables: signed-out visitors can't read anything.
 revoke all on public.applications, public.checklist_items, public.profile from anon;
 
@@ -131,15 +136,15 @@ do $$
 begin
   begin
     alter publication supabase_realtime add table public.applications;
-  exception when duplicate_object then null;
+  exception when others then null; -- already added, or realtime not available
   end;
   begin
     alter publication supabase_realtime add table public.checklist_items;
-  exception when duplicate_object then null;
+  exception when others then null; -- already added, or realtime not available
   end;
   begin
     alter publication supabase_realtime add table public.profile;
-  exception when duplicate_object then null;
+  exception when others then null; -- already added, or realtime not available
   end;
 end $$;
 
@@ -187,3 +192,6 @@ $$;
 
 revoke all on function public.delete_my_account() from public;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- Make the API notice the new tables and permissions straight away.
+notify pgrst, 'reload schema';

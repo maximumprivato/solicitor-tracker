@@ -61,5 +61,6 @@ export const SERVER_STATE: StoreState = {
   email: null,
   saveStatus: 'idle',
   lastSavedAt: null,
+  syncError: null,
   pendingImport: null,
 };
