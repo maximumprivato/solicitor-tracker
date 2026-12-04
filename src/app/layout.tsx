@@ -1,0 +1,47 @@
+import type { ReactNode } from 'react';
+import type { Metadata, Viewport } from 'next';
+import { Instrument_Sans, Sofia_Sans_Condensed } from 'next/font/google';
+import { ProgressProvider } from '@/lib/store/provider';
+import { AppShell } from '@/components/shell/AppShell';
+import { TooltipProvider } from '@/components/ui/tooltip';
+import { Toaster } from '@/components/ui/sonner';
+import './globals.css';
+
+const display = Sofia_Sans_Condensed({ subsets: ['latin'], weight: ['800'], variable: '--font-display', display: 'swap' });
+const body = Instrument_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-body', display: 'swap' });
+
+export const metadata: Metadata = {
+  title: { default: 'Solicitor Apprenticeship Tracker', template: '%s · Apprentice Tracker' },
+  description: 'Track Level 7 solicitor apprenticeship applications: deadlines, progress and prep.',
+  robots: { index: false, follow: false },
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#120D0B' },
+  ],
+};
+
+// Runs before paint so the saved theme never flashes the wrong colours.
+const themeScript = `(function(){try{var t=localStorage.getItem('sat:theme');var d=t==='dark'||((!t||t==='system')&&matchMedia('(prefers-color-scheme: dark)').matches);var e=document.documentElement;if(d)e.classList.add('dark');e.style.colorScheme=d?'dark':'light';}catch(_){}})();`;
+
+export default function RootLayout({ children, drawer }: { children: ReactNode; drawer: ReactNode }) {
+  return (
+    <html lang="en-GB" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body>
+        <ProgressProvider>
+          <TooltipProvider delayDuration={300}>
+            <AppShell drawer={drawer}>{children}</AppShell>
+            <Toaster />
+          </TooltipProvider>
+        </ProgressProvider>
+      </body>
+    </html>
+  );
+}

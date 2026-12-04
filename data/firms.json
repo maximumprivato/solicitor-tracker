@@ -1,0 +1,4656 @@
+{
+ "generatedOn": "2026-12-04",
+ "source": "Research compiled 4 Dec 2026 from firm careers pages, Legal Cheek, AllAboutLaw, TargetJobs, Bright Network, gov.uk. Verify dates on firm sites.",
+ "stages": [
+  "Researched",
+  "Application sent",
+  "Online test",
+  "Video interview",
+  "Assessment centre",
+  "Final interview",
+  "Offer received"
+ ],
+ "firms": [
+  {
+   "id": "kirkland-ellis",
+   "name": "Kirkland & Ellis",
+   "pepGbp": 8200000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contract only (15 TCs); Training contract / vacation scheme only; absent from Legal Cheek 2027 solicitor apprenticeship salary table",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "davis-polk-wardwell",
+   "name": "Davis Polk & Wardwell",
+   "pepGbp": 7310000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence of any apprenticeship; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "gibson-dunn",
+   "name": "Gibson Dunn",
+   "pepGbp": 6600000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (25 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "paul-weiss",
+   "name": "Paul Weiss",
+   "pepGbp": 6430000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contract and vacation schemes only; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "latham-watkins",
+   "name": "Latham & Watkins",
+   "pepGbp": 6400000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (32 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "simpson-thacher-bartlett",
+   "name": "Simpson Thacher & Bartlett",
+   "pepGbp": 6300000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Only launching its first London training contract in 2026",
+   "applyUrl": "https://www.legalcheek.com/2026/01/us-firm-simpson-thacher-to-launch-london-training-contract/",
+   "prep": null
+  },
+  {
+   "id": "milbank",
+   "name": "Milbank",
+   "pepGbp": 5600000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (15 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "sullivan-cromwell",
+   "name": "Sullivan & Cromwell",
+   "pepGbp": 5600000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "king-spalding",
+   "name": "King & Spalding",
+   "pepGbp": 5250000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "ropes-gray",
+   "name": "Ropes & Gray",
+   "pepGbp": 5200000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (15 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "paul-hastings",
+   "name": "Paul Hastings",
+   "pepGbp": 4900000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (12 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "dechert",
+   "name": "Dechert",
+   "pepGbp": 4640000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "London trainees recruited only via vacation schemes",
+   "applyUrl": "https://www.dechert.com/content/dechert/en/careers/london-training-programme/faqs.html",
+   "prep": null
+  },
+  {
+   "id": "sidley-austin",
+   "name": "Sidley Austin",
+   "pepGbp": 4460000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (19 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "debevoise-plimpton",
+   "name": "Debevoise & Plimpton",
+   "pepGbp": 4100000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "fried-frank",
+   "name": "Fried Frank",
+   "pepGbp": 3900000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "willkie-farr-gallagher",
+   "name": "Willkie Farr & Gallagher",
+   "pepGbp": 3750000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "cleary-gottlieb",
+   "name": "Cleary Gottlieb",
+   "pepGbp": 3700000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "weil-gotshal-manges",
+   "name": "Weil Gotshal & Manges",
+   "pepGbp": 3600000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "Up to 2",
+   "salaryText": "£33,000 (+£2,000 sign-on; TargetJobs lists £35,000)",
+   "salaryYear1Gbp": 33000,
+   "opens": "2026-10-01",
+   "deadline": "2027-01-17",
+   "trainingProvider": "BPP",
+   "notes": "Launched 2023; 4 months in business services then 3-4 fee-earning teams; 8 months out for SQE after year 4",
+   "applyUrl": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-programme-september-2027-249061",
+   "prep": {
+    "status_note": "Open for Sept 2027; closes 17 Jan 2027. Note significant London PE partner exits in late 2026 - worth understanding before interview. Salary figure on AllAboutLaw appears truncated.",
+    "process": [
+     "Online application",
+     "Further stages not published in sources found"
+    ],
+    "tests": "",
+    "requirements": "AAB at A level (achieved or in progress); school leavers; recruits nationally, based in London",
+    "salary": "£35,000 starting per TargetJobs 2027 listing (2026 intake was £33,000); law school fees covered",
+    "questions": [],
+    "why_firm": [
+     "Private equity and M&A is Weil's core London practice; advises many of the largest global PE funds",
+     "First US-headquartered firm to launch UK solicitor apprenticeships; very small intake (2 a year)",
+     "Starts with 4 months in business services, then 3-4 fee-earning teams; 8 months out for SQE after year 4",
+     "Final stage mirrors trainees, with possible secondment to Washington DC, Hong Kong, Paris or New York"
+    ],
+    "recent": [
+     {
+      "text": "Advised on the €7.8bn take-private of InPost (Feb 2026)",
+      "url": "https://www.weil.com/people/lewis-blakey"
+     },
+     {
+      "text": "Sidley hiring a 10-partner London PE team from Weil, incl. London MP Jonathan Wood (Nov 2026)",
+      "url": "https://www.nonbillable.co.uk/news/sidley-hires-weil-private-equity-team-london"
+     }
+    ],
+    "events": [
+     {
+      "name": "Weil virtual experience programme (PE, Finance, Restructuring; self-paced)",
+      "date": "Any time",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2609091523/law-apprenticeships-solicitor-apprenticeship-programme-september-2027"
+     }
+    ],
+    "tips": "Do the self-paced virtual experience programme before applying; it covers PE, finance and restructuring work and gives concrete material for 'why Weil'.",
+    "links": [
+     {
+      "label": "TargetJobs Sept 2027 listing",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-programme-september-2027-249061"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/weil-gotshal-manges/"
+     },
+     {
+      "label": "AllAboutLaw Sept 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2609091523/law-apprenticeships-solicitor-apprenticeship-programme-september-2027"
+     },
+     {
+      "label": "Weil events 2026-27",
+      "url": "https://targetjobs.co.uk/jobs/events-2026-and-2027-249059"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cooley",
+   "name": "Cooley",
+   "pepGbp": 3440000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (6 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "akin",
+   "name": "Akin",
+   "pepGbp": 3350000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (8 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "white-case",
+   "name": "White & Case",
+   "pepGbp": 3300000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "4",
+   "salaryText": "£33,000 (+£1,000 set-up bonus)",
+   "salaryYear1Gbp": 33000,
+   "opens": "2026-09-24",
+   "deadline": "2027-01-03",
+   "trainingProvider": "University of Law",
+   "notes": "'Launch into Law'; first intake 2025; 4 days in office, 1 day study; open day 15 Dec 2026 (sign-up closed 15 Nov)",
+   "applyUrl": "https://www.whitecase.com/careers/locations/uk/early-careers/our-offer/solicitor-apprenticeships",
+   "prep": {
+    "status_note": "Open; closes 3 Jan 2027 - one of the earliest deadlines in this group.",
+    "process": [
+     "Online application form",
+     "Immersive skills-based online assessment",
+     "Video assessment (3 questions)",
+     "Telephone interview",
+     "Assessment day: interview, written assessment, group exercise"
+    ],
+    "tests": "Immersive skills-based online assessment (provider not named); video interview with 2 mins prep and 2 mins to answer per question",
+    "requirements": "AAB at A level (predicted or achieved); FAQ says 7 GCSEs at grade 6+ incl. Maths and English (another section says 9-7); Year 13 or above; mitigating circumstances section on form",
+    "salary": "£33,000 starting, rising annually; £1,000 set-up bonus; tuition paid",
+    "questions": [
+     "Why White & Case specifically (on application form)"
+    ],
+    "why_firm": [
+     "Global US firm (43 offices) strong in cross-border M&A, leveraged finance and UK public takeovers",
+     "Starts with 6 months in a business services team plus extended induction, then year-long practice placements",
+     "Day release at University of Law; secondments possible later",
+     "Values: Pioneering, United, Human; won Legal Cheek Sixth Formers Firm of Choice 2025"
+    ],
+    "recent": [
+     {
+      "text": "Advised lead arrangers on financing EQT's £10.9bn offer for Intertek (2026)",
+      "url": "https://www.whitecase.com/news/press-release/white-case-advises-lead-arrangers-financing-eqts-ps109-billion-cash-offer"
+     }
+    ],
+    "events": [
+     {
+      "name": "Launch into Law open day (applications closed 15 Nov)",
+      "date": "2026-12-15",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/white-case-llp/launch-into-law-solicitor-apprenticeship-open-day-1"
+     },
+     {
+      "name": "Legal Cheek sixth-former insight session (several firms attend)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/white-case"
+     }
+    ],
+    "tips": "Make the 'why White & Case' answer specific (global network, cross-border work, business services start); apprentices say the business services seat builds soft skills and integration before legal seats.",
+    "links": [
+     {
+      "label": "Firm Launch into Law page",
+      "url": "https://www.whitecase.com/careers/locations/uk/early-careers/our-offer/solicitor-apprenticeships"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/white-case"
+     },
+     {
+      "label": "Bright Network listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/white-case-llp/launch-into-law-solicitor-apprenticeship-1"
+     },
+     {
+      "label": "Gradcracker listing",
+      "url": "https://www.gradcracker.com/hub/1399/white-and-case/degree-apprenticeship/84184/launch-into-law-solicitor-apprenticeship"
+     }
+    ]
+   }
+  },
+  {
+   "id": "goodwin",
+   "name": "Goodwin",
+   "pepGbp": 3200000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "dla-piper",
+   "name": "DLA Piper",
+   "pepGbp": 3100000,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "London (2027); apprentices also in Manchester, Leeds, Birmingham",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Leeds"
+   ],
+   "places": "5",
+   "salaryText": "£28,500",
+   "salaryYear1Gbp": 28500,
+   "opens": "2027-01-04",
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "London applications open 4 Jan 2027; closing date and 2027 regional offices not stated",
+   "applyUrl": "https://careers.dlapiper.com/early-careers/europe/uk/apprenticeships.html",
+   "prep": {
+    "status_note": "London 2027 applications open Mon 4 Jan 2027 (deadline not yet published; 2026 round closed 20 Feb). Leeds 2027 is register-interest only. Eligibility note says start is August 2027.",
+    "process": [
+     "Realistic Job Preview (unassessed)",
+     "Online application with CV (no cover letter)",
+     "Rare contextual survey",
+     "Online assessment",
+     "Virtual case study + discussion with assessor",
+     "In-person assessment centre"
+    ],
+    "tests": "Adaptive online assessment (no prep needed); ~1hr virtual case study testing critical thinking and commercial awareness",
+    "requirements": "AAB at A-level (or equivalent); GCSEs not specified. UK resident for last 3 years, permanent right to live/work in UK for whole programme. Funded via Level 7 levy so no prior degree route.",
+    "salary": "Not published for 2027 London; Legal Cheek lists £28,500 yr 1 for regional offices (older figure)",
+    "questions": [],
+    "why_firm": [
+     "Big global M&A house: says it has been No.1 for global M&A deal volume (Mergermarket) for 16 straight years; 225+ PE lawyers",
+     "Six-year Level 7 with University of Law, one study day a week, ULaw skills coach every 10-12 weeks",
+     "Four 12-month rotations then four 6-month seats, with optional client and international secondments",
+     "Values curiosity, proactivity, collaboration and commercial thinking"
+    ],
+    "recent": [
+     {
+      "text": "Oct 2026: London-led team advised TowerBrook-backed TXO on buying Wesbell Communications, incl. acquisition debt financing",
+      "url": "https://www.dlapiper.com/en/news/2026/10/dla-piper-guides-on-the-acquisition-of-wesbell-communications-holding-inc"
+     }
+    ],
+    "events": [],
+    "tips": "Recruiters want evidence of thorough firm research and a clear 'why DLA Piper'; use a different, evidenced example for each skill, and a clean, quantified CV.",
+    "links": [
+     {
+      "label": "DLA Piper UK solicitor apprenticeship page",
+      "url": "https://careers.dlapiper.com/early-careers/europe/uk/apprenticeships.html"
+     },
+     {
+      "label": "Chambers Student apprenticeship profile",
+      "url": "https://www.chambersstudent.co.uk/where-to-start/solicitor-apprenticeships/solicitor-apprenticeship-profile-dla-piper/"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/dla-piper"
+     },
+     {
+      "label": "Leeds 2027 register interest (Higherin)",
+      "url": "https://higherin.com/jobs/43267/dla-piper/register-your-interest-solicitor-degree-apprenticeship-2027-yorkshire-leeds"
+     }
+    ]
+   }
+  },
+  {
+   "id": "macfarlanes",
+   "name": "Macfarlanes",
+   "pepGbp": 3100000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Only Legal Academy work experience (Feb 2027) and Brunel Training Scholarship; TC route",
+   "applyUrl": "https://macfarlanes.com/join-us/early-legal-careers/widening-access-to-law",
+   "prep": null
+  },
+  {
+   "id": "orrick",
+   "name": "Orrick",
+   "pepGbp": 3100000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (6 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "vinson-elkins",
+   "name": "Vinson & Elkins",
+   "pepGbp": 2980000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "hogan-lovells-cadwalader",
+   "name": "Hogan Lovells Cadwalader",
+   "pepGbp": 2670000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "2",
+   "salaryText": "£30,000",
+   "salaryYear1Gbp": 30000,
+   "opens": "2026-11-01",
+   "deadline": "2027-01-31",
+   "trainingProvider": "Not found (City Century partnership)",
+   "notes": "Hogan Lovells scheme (launched 2024) continued after 2026 Cadwalader merger",
+   "applyUrl": "https://ukearlycareers.hlc.com",
+   "prep": {
+    "status_note": "Open; closes 31 Jan 2027. Bright Network mentions City Century partnership while Legal Cheek names BPP - confirm provider. Apply URL is the domain LawCareers.Net gives for applications.",
+    "process": [
+     "Online application",
+     "Critical thinking test",
+     "Assessment centre with HR and partner interviews (firm-wide method; apprentice specifics not detailed)"
+    ],
+    "tests": "Critical thinking test (psychometric)",
+    "requirements": "AAB at A level (contextual recruitment and mitigating circumstances considered); 5 GCSEs at grade 4+ incl. English and Maths",
+    "salary": "£30,000 year 1 + £2,000 sign-on bonus; years 2-4 undisclosed; £56,000 yr5, £61,000 yr6",
+    "questions": [],
+    "why_firm": [
+     "Formed by Hogan Lovells-Cadwalader merger in summer 2026; strong in regulated sectors, finance and transactions",
+     "Years 1-4: four year-long rotations across eight practice areas incl. corporate and finance; years 5-6: six-month trainee seats",
+     "Part-time BPP law degree; apprentice skills course 'Leading Minds' and an L&D contact",
+     "Small intake (2 a year) in London"
+    ],
+    "recent": [
+     {
+      "text": "Advised on the £2.7bn Tate & Lyle takeover bid, opposite Linklaters (May 2026)",
+      "url": "https://www.legalbusiness.co.uk/firms_companies/linklaters/"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (several firms attend)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/hogan-lovells-cadwalader/"
+     }
+    ],
+    "tips": "Apprentices advise practising the critical thinking test heavily, researching how each firm's scheme differs, and getting several people to proofread. Recruiters want varied examples from study, part-time work and personal life.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/hogan-lovells-cadwalader/"
+     },
+     {
+      "label": "Bright Network listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/hogan-lovells-cadwalader/solicitor-apprenticeship"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611271309/law-apprenticeships-solicitor-apprenticeship-2027"
+     },
+     {
+      "label": "Early careers FAQ",
+      "url": "https://ukearlycareers.hoganlovells.com/contact-us/faq"
+     }
+    ]
+   }
+  },
+  {
+   "id": "linklaters",
+   "name": "Linklaters",
+   "pepGbp": 2480000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "6",
+   "salaryText": "£32,000",
+   "salaryYear1Gbp": 32000,
+   "opens": "2026-10-20",
+   "deadline": "2027-02-12",
+   "trainingProvider": null,
+   "notes": "Six-year programme aimed at Year 13 students; January 2027 open day",
+   "applyUrl": "https://careers.linklaters.com/early-careers/solicitor-apprenticeships",
+   "prep": {
+    "status_note": "Open for Sept 2027; closes 12 Feb 2027. Apprentice open day applications close 16 Dec 2026 - apply now. Firm careers page partly shows older cycle info, so confirm test format in portal.",
+    "process": [
+     "Online application with motivation questions",
+     "Linklaters Online Assessment (within 5 days)",
+     "Video interview",
+     "Assessment centre: HR competency interview, partner interview, group exercise, written task"
+    ],
+    "tests": "Linklaters Online Assessment based on its success framework (2027 listing); earlier cycles used the Watson Glaser critical thinking test",
+    "requirements": "AAB at A level; 5 GCSEs at grade 4+ incl. Maths and English; no completed degree; right to work in UK; lived in UK for 3 years before start",
+    "salary": "£32,000 in year 1; years 2-4 undisclosed; £56,000 year 5, £61,000 year 6; £3,000 sign-on bonus",
+    "questions": [
+     "Motivation questions on why Linklaters and why a solicitor apprenticeship (word limits not published)"
+    ],
+    "why_firm": [
+     "Magic Circle firm with top-tier corporate and private equity work; recent lead roles on large UK public takeovers",
+     "Six-year London programme: annual rotations in years 1-4, then four six-month trainee seats in years 5-6",
+     "BPP law degree via one study day a week; a Principal (senior lawyer) supervises in each department",
+     "Partners openly champion the scheme; firm stresses attitude and curiosity over background"
+    ],
+    "recent": [
+     {
+      "text": "Advised on Vodafone's £4.3bn buyout of CK Hutchison's stake in VodafoneThree, alongside Slaughter and May (May 2026)",
+      "url": "https://www.legalbusiness.co.uk/firms_companies/linklaters/"
+     },
+     {
+      "text": "Advised on Frasers Group's purchase of Harvey Nichols out of administration (Aug 2026)",
+      "url": "https://www.globallegalpost.com/law-firms/linklaters-1364850941/news"
+     }
+    ],
+    "events": [
+     {
+      "name": "Linklaters solicitor apprentice open day (January 2027) - apply by 16 Dec 2026",
+      "date": "January 2027",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/linklaters"
+     },
+     {
+      "name": "Legal Cheek sixth-former insight session (several firms attend)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/linklaters"
+     }
+    ],
+    "tips": "Apprentices say research specific parts of the firm rather than its generic overview, and be yourself; sponsoring partner Susan Roscoe says attitude matters most. Practise critical-thinking style tests.",
+    "links": [
+     {
+      "label": "Firm apprenticeship page",
+      "url": "https://careers.linklaters.com/early-careers/solicitor-apprenticeships"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/linklaters"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610211857/law-apprenticeships-solicitor-apprenticeship"
+     },
+     {
+      "label": "TargetJobs 2027 listing",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeships-254935"
+     }
+    ]
+   }
+  },
+  {
+   "id": "morrison-foerster",
+   "name": "Morrison Foerster",
+   "pepGbp": 2410000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "No evidence found; verdict rests on absence from trackers",
+   "applyUrl": "https://www.legalcheek.com/2026/10/exclusive-data-solicitor-apprentices-can-earn-up-to-33k-straight-out-of-school-and-thats-before-bonuses/",
+   "prep": null
+  },
+  {
+   "id": "katten",
+   "name": "Katten",
+   "pepGbp": 2400000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contracts only (3 TCs)",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "mayer-brown",
+   "name": "Mayer Brown",
+   "pepGbp": 2360000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "2",
+   "salaryText": "£30,000 per firm (Legal Cheek: £28,000; +£3,000 sign-on)",
+   "salaryYear1Gbp": 30000,
+   "opens": "2026-09-01",
+   "deadline": "2027-02-14",
+   "trainingProvider": "BPP University",
+   "notes": "Running since 2016; first 12 months in London office before moving into legal practice; pay matches trainees in years 5-6",
+   "applyUrl": "https://www.mayerbrown.com/en/careers/students-and-graduates/europe/london-solicitor-apprenticeship",
+   "prep": {
+    "status_note": "Open; closes 14 Feb 2027 (AllAboutLaw also shows 15 Feb). No 2026 deal news found for London office in time budget.",
+    "process": [
+     "Online application (education, work experience)",
+     "Immersive assessment (alongside application)",
+     "Virtual interview with graduate recruitment",
+     "Assessment day: group and individual exercises, final interview"
+    ],
+    "tests": "Immersive assessment: behavioural, numerical and verbal reasoning plus video responses (performance report given)",
+    "requirements": "School leavers; grade minimums not listed on firm page (check portal)",
+    "salary": "£30,000 starting, rising yearly to match trainee pay in years 5-6; £3,000 welcome bonus",
+    "questions": [],
+    "why_firm": [
+     "International firm for major corporates, funds and banks; strong finance/capital markets profile",
+     "First 12 months in business services (e.g. Risk and Compliance), then legal practices",
+     "BPP University with one study day a week; tutors are qualified lawyers",
+     "Smaller, tight-knit London office"
+    ],
+    "recent": [],
+    "events": [],
+    "tips": "Check the application carefully for errors (the firm flags this); non-legal work experience counts if you show transferable skills.",
+    "links": [
+     {
+      "label": "Firm apprenticeship page",
+      "url": "https://www.mayerbrown.com/en/careers/students-and-graduates/europe/london-solicitor-apprenticeship"
+     },
+     {
+      "label": "AllAboutLaw listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2609091609/training-contracts-london-solicitor-apprenticeship"
+     },
+     {
+      "label": "LawCareers.Net firm profile",
+      "url": "https://www.lawcareers.net/Solicitors/Detail.aspx?r=3199"
+     }
+    ]
+   }
+  },
+  {
+   "id": "clifford-chance",
+   "name": "Clifford Chance",
+   "pepGbp": 2300000,
+   "scheme": "Other",
+   "status2027": null,
+   "officesText": "Newcastle (paralegal apprenticeship)",
+   "cities": [
+    "Newcastle"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Does not run a solicitor apprenticeship; Newcastle paralegal apprenticeship only",
+   "applyUrl": "https://www.legalcheek.com/2026/09/exclusive-data-trainee-numbers-fall-by-2-across-over-100-legal-cheek-most-list-firms/",
+   "prep": null
+  },
+  {
+   "id": "a-o-shearman",
+   "name": "A&O Shearman",
+   "pepGbp": 2200000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "6",
+   "salaryText": "£32,000 (+£3,000 sign-on)",
+   "salaryYear1Gbp": 32000,
+   "opens": "2026-12-01",
+   "deadline": "2027-02-17",
+   "trainingProvider": "BPP University",
+   "notes": "Programme since 2022; LLB (Hons) Law and Legal Practice; years 5-6 focus on SQE",
+   "applyUrl": "https://careers.aoshearman.com/en/london-solicitor-apprenticeships",
+   "prep": {
+    "status_note": "Opened 1 Dec 2026; closes 17 Feb 2027 at 5pm. Start Aug/Sept 2027.",
+    "process": [
+     "Online application (education, work experience)",
+     "Online interactive assessment incl. recorded video question",
+     "Two-day discovery and assessment experience: case study interview and scenario-based interview",
+     "Decision with feedback"
+    ],
+    "tests": "Interactive assessment with situational judgement, verbal and numerical reasoning, plus 2-minute video motivation answer (provider not named)",
+    "requirements": "AAB at A level; 7 GCSEs at grade 6+ incl. Maths and English; Year 13 or school leaver without a degree; lived in UK last 3 years and permanent right to live/work in UK",
+    "salary": "£32,000 in year 1, rising each year; £3,000 sign-on bonus; tuition paid",
+    "questions": [
+     "Recorded video motivation question, 2-minute answer"
+    ],
+    "why_firm": [
+     "First Magic Circle firm to run solicitor apprenticeships; 2024 merger with Shearman & Sterling gives major US reach",
+     "Strong corporate/PE and finance; departments include Corporate, Finance, Disputes and ENRI",
+     "Sub-rotation system: time with different teams inside each department; exposure to fuse legal-tech incubator",
+     "BPP University LLB; trainee-style seats in years 4-6; secondment opportunities"
+    ],
+    "recent": [
+     {
+      "text": "Advised on the $8.9bn acquisition of Boots, opposite Davis Polk (Oct 2026)",
+      "url": "https://www.globallegalpost.com/law-firms/ao-shearman-1607689887/news"
+     },
+     {
+      "text": "Advised Partners Group on acquiring AVK Power Solutions, an AI/data-centre power play (Aug 2026)",
+      "url": "https://www.mondaq.com/pressrelease/204648/ao-shearman-advises-partners-group-on-acquisition-of-avk-power-solutions"
+     }
+    ],
+    "events": [],
+    "tips": "Application and online assessment must both be done before the deadline; legal experience is not required, so draw on any work showing transferable skills. Practise case-study style discussions for the assessment day.",
+    "links": [
+     {
+      "label": "Firm apprenticeship page",
+      "url": "https://careers.aoshearman.com/en/london-solicitor-apprenticeships"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/ao-shearman/"
+     },
+     {
+      "label": "Bright Network 2027 listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/allen-overy/solicitor-apprenticeships-2027"
+     },
+     {
+      "label": "TargetJobs 2027 listing",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-london-2027-261723"
+     }
+    ]
+   }
+  },
+  {
+   "id": "freshfields",
+   "name": "Freshfields",
+   "pepGbp": 2200000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "6",
+   "salaryText": "£32,000 (+£3,000 sign-on)",
+   "salaryYear1Gbp": 32000,
+   "opens": "2026-11-02",
+   "deadline": "2027-01-21",
+   "trainingProvider": "BPP University",
+   "notes": "Legal Cheek lists 29 Jan close; firm says 21 Jan (use firm date); non-rolling; AAB required; Manchester hub is paralegal only",
+   "applyUrl": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/solicitor-apprenticeship-program",
+   "prep": {
+    "status_note": "Open for Sept 2027. Deadline conflict: firm page says 21 Jan 2027; TargetJobs/AllAboutLaw say 28 Jan; Legal Cheek says 29 Jan. Use 21 Jan to be safe.",
+    "process": [
+     "Eligibility check",
+     "Online application (structured questions)",
+     "Career Conversation with Early Careers team",
+     "Assessment centre"
+    ],
+    "tests": "",
+    "requirements": "AAB at A level; 7+ GCSEs at grade 6/B incl. English and Maths; no prior higher-education study; UK resident for 3 years before start; firm describes scheme as for UK national school leavers",
+    "salary": "£32,000 starting (2027 listings), rising annually; later years undisclosed",
+    "questions": [
+     "Structured questions on why a solicitor apprenticeship and interest in business (exact wording/limits not published)"
+    ],
+    "why_firm": [
+     "Magic Circle firm with leading public M&A and private equity practice (e.g. acting for EQT on Intertek)",
+     "Years 1-4 rotate annually across practice groups; supervisor, apprentice buddy and partner mentor support",
+     "Apprentices also get touchpoints in business services teams, unlike trainees, for a whole-firm view",
+     "BPP law degree with one study day a week at Waterloo campus"
+    ],
+    "recent": [
+     {
+      "text": "Acted for EQT on its £10.9bn takeover of FTSE 100 Intertek (June 2026)",
+      "url": "https://www.globallegalpost.com/news/freshfields-slaughters-score-lead-roles-on-eqts-ps11bn-intertek-takeover-334859098"
+     },
+     {
+      "text": "Advised TalkTalk on its acquisition by BT Group (Oct 2026)",
+      "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-longstanding-client-talktalk-on-acquisition-by-bt-group"
+     }
+    ],
+    "events": [],
+    "tips": "Applications are reviewed only after the window closes (non-rolling), so polish rather than rush; the firm stresses real work from day one and broader business understanding, so show interest in how a law firm runs as a business.",
+    "links": [
+     {
+      "label": "Firm apprenticeship page",
+      "url": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/solicitor-apprenticeship-program"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://legalcheek.com/solicitor-apprenticeship/freshfields"
+     },
+     {
+      "label": "TargetJobs 2027 listing",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-programme-255091"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611041108/law-apprenticeships-solicitor-apprenticeship-programme-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "greenberg-traurig",
+   "name": "Greenberg Traurig",
+   "pepGbp": 2200000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "London careers page lists the training contract only",
+   "applyUrl": "https://www.gtlaw.com/en/general/careers/law-students/europe-law-students/london-trainee-recruiting",
+   "prep": null
+  },
+  {
+   "id": "baker-mckenzie",
+   "name": "Baker McKenzie",
+   "pepGbp": 1800000,
+   "scheme": "Yes",
+   "status2027": "Unknown",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "5",
+   "salaryText": "£34,000 (+£4,000 sign-on)",
+   "salaryYear1Gbp": 34000,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "New scheme launched 2 Dec 2026; first cohort Sept 2027; application dates not yet found - check firm site now",
+   "applyUrl": "https://www.legalcheek.com/2026/12/baker-mckenzie-launches-solicitor-apprentice-programme-with-34k-starting-salary/",
+   "prep": {
+    "status_note": "Confirmed by Legal Cheek (2 Dec 2026): new London scheme, 5 places a year, first intake Sept 2027, £34k + £4k sign-on. Application dates not yet published; check the firm careers site.",
+    "process": [],
+    "tests": "",
+    "requirements": "",
+    "salary": "",
+    "questions": [],
+    "why_firm": [
+     "Largest London practice group is corporate: M&A, IPOs, private equity and public takeovers",
+     "Market-leading London tax practice",
+     "Global firm (70+ offices) with international secondments for trainees"
+    ],
+    "recent": [],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "Baker McKenzie UK programmes",
+      "url": "https://uk-graduates.bakermckenzie.com/programmes/"
+     },
+     {
+      "label": "BEGINNINGS programme (Year 12)",
+      "url": "https://uk-graduates.bakermckenzie.com/programmes/beginnings-at-baker-mckenzie/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "squire-patton-boggs",
+   "name": "Squire Patton Boggs",
+   "pepGbp": 1700000,
+   "scheme": "Other",
+   "status2027": "Unknown",
+   "officesText": "Birmingham, Leeds, London, Manchester (paralegal apprenticeship)",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Leeds"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "BPP (Level 3)",
+   "notes": "Recruits solicitor apprentices via 2-year Level 3 paralegal apprenticeship; progression to solicitor apprenticeship 'explored', not guaranteed; 2027 dates not found",
+   "applyUrl": "https://www.squirepattonboggs.com/join-us/student-and-graduate-opportunities/uk-paralegal-apprenticeship-program/",
+   "prep": {
+    "status_note": "PARALEGAL-FIRST ROUTE: no direct Level 7 entry; solicitor apprentices recruited via the Level 3 paralegal apprenticeship. 2026 window ran roughly Mar-Apr 2026, so a Sept 2027 window likely opens spring 2027 (inference, not confirmed).",
+    "process": [
+     "Written application",
+     "Further stages not published"
+    ],
+    "tests": "",
+    "requirements": "Final year of secondary education; GCSE requirements apply (not specified in sources). Offices: Birmingham, Leeds, London, Manchester (about one apprentice per office).",
+    "salary": "Not published.",
+    "questions": [],
+    "why_firm": [
+     "US-headquartered global firm with large UK presence; active London corporate/PE team (e.g. sell-side for PE-backed businesses)",
+     "Two-year Level 3 paralegal apprenticeship (BPP CertHE) is the feeder: aim is for all apprentices to continue onto the solicitor apprenticeship",
+     "Apprentice sits in one practice group throughout the paralegal stage",
+     "Trainees describe a non-hierarchical culture"
+    ],
+    "recent": [
+     {
+      "text": "Advised Smiths Group on £2bn sale of Smiths Detection to CVC Capital Partners (completion expected H2 2026)",
+      "url": "https://www.squirepattonboggs.com/news/squire-patton-boggs-advises-smiths-group-plc-on-2billion-sale-of-smiths-detection-to-cvc-capital-partners/"
+     },
+     {
+      "text": "Advised H2 Equity Partners on sale of Global Vehicle Group to PE firm Palladian (2026)",
+      "url": "https://www.squirepattonboggs.com/news/squire-patton-boggs-advises-h2-equity-partners-on-sale-of-global-vehicle-group/"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "UK Trainees & Apprentices page",
+      "url": "https://squirepattonboggs.com/en/careers/about/student-and-graduate/events-and-open-days"
+     },
+     {
+      "label": "LawCareers.Net paralegal apprentice listing (2026)",
+      "url": "https://www.lawcareers.net/Starting-Out/Law-Apprenticeships-Guide/LegalApprenticeshipVacancies/25-03-2026-1000-Squire-Patton-Boggs-UK-LLP-Paralegal-apprentice"
+     },
+     {
+      "label": "Chambers Student firm profile",
+      "url": "https://chambers.com/student/law-firm/squire-patton-boggs"
+     }
+    ]
+   }
+  },
+  {
+   "id": "eversheds-sutherland",
+   "name": "Eversheds Sutherland",
+   "pepGbp": 1600000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London, Birmingham, Manchester, Leeds",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Leeds"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not stated",
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": "2027-01-25",
+   "trainingProvider": null,
+   "notes": "Running since 2016; firm confirms 2027 applications open",
+   "applyUrl": "https://www.eversheds-sutherland.com/en/united-kingdom/careers/careers-page/students-and-recent-graduates/apprenticeships",
+   "prep": {
+    "status_note": "Open now; closes 11:59pm 25 Jan 2027. Salary figures on firm page may be from an earlier year.",
+    "process": [
+     "Online application form",
+     "Strengths-based video interview",
+     "Selection day: strengths-based interview with a lawyer + role-play"
+    ],
+    "tests": "",
+    "requirements": "Five GCSEs A-C incl. Maths and English; predicted 128 UCAS points (ABB) excluding General Studies/Critical Thinking. Offices: London, Birmingham, Manchester, Leeds.",
+    "salary": "London £26,500; outside London £24,100 (yr 1, per firm page)",
+    "questions": [],
+    "why_firm": [
+     "Broad full-service global firm (74 offices) incl. corporate M&A, public company advisory and private capital",
+     "Apprentices build one main practice area in yrs 1-4, then four 6-month seats with graduate trainees in yrs 5-6",
+     "Study day on Mondays with a legal training provider; paid study leave for assessments",
+     "Values: teamwork, client centredness, continuous improvement, accountability, straightforwardness, mutual respect"
+    ],
+    "recent": [
+     {
+      "text": "Apr 2026: sole legal adviser to AIM-listed Van Elle Holdings on its acquisition by Strabag",
+      "url": "https://www.eversheds-sutherland.com/en/spain/news/advising-van-elle"
+     },
+     {
+      "text": "Feb 2026: advised Ori Industries shareholders on merger with Brookfield-backed Radiant",
+      "url": "https://www.legaleraonline.com/amp/global/deal-street/eversheds-sutherland-advised-on-merger-of-ai-cloud-operator-ori-industries-with-brookfield-owned-radiant-982404"
+     }
+    ],
+    "events": [],
+    "tips": "Tailor every written answer precisely to the question with excellent writing; connect with current apprentices and grad recruitment on LinkedIn. Map examples to the six values.",
+    "links": [
+     {
+      "label": "Firm apprenticeships page",
+      "url": "https://www.eversheds-sutherland.com/en/united-kingdom/careers/careers-page/students-and-recent-graduates/apprenticeships"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=199731"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ashurst-perkins-coie",
+   "name": "Ashurst Perkins Coie",
+   "pepGbp": 1590000,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "3",
+   "salaryText": "£31,000",
+   "salaryYear1Gbp": 31000,
+   "opens": "2026-11",
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "Firm said applications open November 2026; closing date not found",
+   "applyUrl": "https://www.ashurstperkinscoie.com/en/careers/students-and-graduates/uk-solicitor-apprenticeship/",
+   "prep": {
+    "status_note": "NO 2027 INTAKE: firm page now says it has no current plans to recruit apprentices in 2027 and to check back in winter 2027 for the 2028 programme. Earlier text said 2027 would open Nov 2026, so the plan changed.",
+    "process": [
+     "Short online application form",
+     "Online ability (psychometric) test",
+     "1-hour telephone interview with Early Careers",
+     "Assessment centre: group exercise + competency interview"
+    ],
+    "tests": "Psychometric ability test (provider not named)",
+    "requirements": "3 Cs at A-level (achieved or predicted); must not already hold a law degree or Level 7 apprenticeship; right to work in UK; London-based.",
+    "salary": "£31,000 yr 1 + £1,000 starting bonus; £60k yr 5, £65k yr 6 (Legal Cheek)",
+    "questions": [
+     "Why a career in commercial law?",
+     "Why Ashurst Perkins Coie?"
+    ],
+    "why_firm": [
+     "Core strengths in M&A, corporate and structured finance; June 2026 transatlantic merger with Perkins Coie created ~3,000 lawyers in 50+ offices",
+     "Apprentices sit in one department for years 1-4, then 6-month rotations in years 5-6; secondments possible from year 2",
+     "University of Law LLB, four days in office and one study day; supervisor and buddy",
+     "Described by apprentices as collaborative and relatively relaxed; one of the first firms to take apprentices"
+    ],
+    "recent": [
+     {
+      "text": "2026: Ashurst and US firm Perkins Coie merged (summer 2026) to form Ashurst Perkins Coie",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/ashurst-perkins-coie/"
+     }
+    ],
+    "events": [],
+    "tips": "Research practice areas before picking a team (one apprentice chose corporate for breadth); show you can juggle work and study.",
+    "links": [
+     {
+      "label": "Firm solicitor apprenticeship page",
+      "url": "https://www.ashurstperkinscoie.com/en/careers/students-and-graduates/uk-solicitor-apprenticeship/"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/ashurst-perkins-coie/"
+     },
+     {
+      "label": "ACCESS Ashurst Perkins Coie programme",
+      "url": "https://www.ashurstperkinscoie.com/en/careers/students-and-graduates/uk-access-ashurst-perkins-coie/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hsf-kramer",
+   "name": "HSF Kramer",
+   "pepGbp": 1530000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "4",
+   "salaryText": "£28,000 (2026 intake also had £3,000 sign-on)",
+   "salaryYear1Gbp": 28000,
+   "opens": "2026-10-26",
+   "deadline": "2027-02-15",
+   "trainingProvider": null,
+   "notes": "Launched autumn 2024; Belfast scheme is Northern Ireland (out of scope)",
+   "applyUrl": "https://www.brightnetwork.co.uk/graduate-jobs/herbert-smith-freehills-kramer/solicitor-apprenticeship-london-2027",
+   "prep": {
+    "status_note": "Open; closes 15 Feb 2027. Salary for 2027 intake not confirmed (listings say 'competitive').",
+    "process": [
+     "Online application",
+     "Later stages not published in sources found"
+    ],
+    "tests": "",
+    "requirements": "AAB at A level; 7 GCSEs at grade 6+ incl. Maths and English; aged 16+; UK citizen or right of residency",
+    "salary": "£28,000 year 1 per Legal Cheek (2026 intake also had £3,000 sign-on bonus); £56,000 yr5, £61,000 yr6",
+    "questions": [],
+    "why_firm": [
+     "Merged with US firm Kramer Levin (2025); $2.4bn first post-merger revenue; strong UK public M&A and disputes",
+     "Yearly rotations in corporate, finance, employment with stated seat preferences; then four six-month seats in years 5-6",
+     "Part-time LLB in person plus SQE prep with BPP; possible client secondment",
+     "Up to 4 apprentices a year; firm stresses widening access to legal careers"
+    ],
+    "recent": [
+     {
+      "text": "Advised UBS on Zurich's £8.2bn takeover of Beazley (Mar 2026)",
+      "url": "https://www.hsfkramer.com/news/2026-03/hsf-kramer-advises-ubs-on-zurichs-8-2-billion-takeover-of-beazley-plc"
+     },
+     {
+      "text": "Acted for Sky opposite Freshfields (ITV) in a deal set to reshape UK TV (2026)",
+      "url": "https://www.globallegalpost.com/law-firms/hsf-kramer-17712811/news"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (several firms attend)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/herbert-smith-freehills-kramer/"
+     }
+    ],
+    "tips": "Early careers manager Hiral Shah advises reflecting on why law and an apprenticeship fit your goals, and writing clearly and concisely; authenticity beats perfect answers. Apprentices say use concrete examples (e.g. a deal you followed) not generic statements.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/herbert-smith-freehills-kramer/"
+     },
+     {
+      "label": "Bright Network 2027 listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/herbert-smith-freehills-kramer/solicitor-apprenticeship-london-2027"
+     },
+     {
+      "label": "Gradcracker 2027 listing",
+      "url": "https://www.gradcracker.com/hub/849/herbert-smith-freehills-kramer/degree-apprenticeship/82217/2027-london-solicitor-apprenticeship"
+     },
+     {
+      "label": "LawCareers.Net vacancy",
+      "url": "https://www.lawcareers.net/Starting-Out/Law-Apprenticeships-Guide/LegalApprenticeshipVacancies/28-10-2026-1011-Herbert-Smith-Freehills-Kramer-LLP-Solicitor-apprenticeship-202"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reed-smith",
+   "name": "Reed Smith",
+   "pepGbp": 1500000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London (assumed)",
+   "cities": [
+    "London"
+   ],
+   "places": "3",
+   "salaryText": "£27,000",
+   "salaryYear1Gbp": 27000,
+   "opens": null,
+   "deadline": "2027-01-08",
+   "trainingProvider": null,
+   "notes": "Office not verified on firm site",
+   "applyUrl": "https://www.reedsmith.com/join-us/united-kingdom/solicitor-apprenticeships/",
+   "prep": {
+    "status_note": "Open now; closes 11:59pm 8 Jan 2027 (AllAboutLaw). Firm page did not show dates when checked. Only second intake, so small numbers.",
+    "process": [
+     "Online application form",
+     "Online scenario-based assessment",
+     "Written motivational questions",
+     "On-demand video interview",
+     "Informal call with early careers team",
+     "In-person assessment centre (London)"
+    ],
+    "tests": "Online work-scenario assessment on strengths and transferable skills (provider not named)",
+    "requirements": "ABB at A-level; at least seven GCSEs at grade 6+ incl. Maths and English. UK national or 3 years' UK residence; eligible for Level 7 funding; Year 13/school leaver with no degree.",
+    "salary": "£27,000 yr 1 + £2,000 sign-on bonus; rises yearly (2026 cohort: £53k yr 5, £58k yr 6)",
+    "questions": [
+     "Motivational questions on why you want to be a solicitor at Reed Smith (exact wording and word limits not published)"
+    ],
+    "why_firm": [
+     "London is its largest office (350+ lawyers); sector focus on financial services, life sciences, energy, transport and media & entertainment",
+     "Distinctive structure: business services + legal tech (yrs 1-2), paralegal in 2+ practice groups (yrs 3-4), trainee seats with optional secondment (yrs 5-6)",
+     "Brand-new scheme (first cohort Sept 2026, ~3 places): small, high-visibility cohort; member of City Century",
+     "Active London mid-market PE/M&A and ECM practice"
+    ],
+    "recent": [
+     {
+      "text": "2026: London team advised on the £11.3m recommended takeover of essensys plc and on Concord's combination with BMG",
+      "url": "https://www.reedsmith.com/fr/professionals/b/baxter-thomas"
+     }
+    ],
+    "events": [],
+    "tips": "Tie motivation to the sectors (media, energy, financial services) and to the legal-tech element of years 1-2; no prior work experience needed for the online test.",
+    "links": [
+     {
+      "label": "Firm solicitor apprenticeship page",
+      "url": "https://www.reedsmith.com/join-us/united-kingdom/solicitor-apprenticeships/"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/reed-smith-solicitor-apprenticeship/"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610301223/law-apprenticeships-solicitor-apprenticeship-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "norton-rose-fulbright",
+   "name": "Norton Rose Fulbright",
+   "pepGbp": 1480000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "3-4",
+   "salaryText": "£30,000",
+   "salaryYear1Gbp": 30000,
+   "opens": "2026-11-02",
+   "deadline": "2027-02-19",
+   "trainingProvider": "BPP",
+   "notes": "Firm advert says up to 4 places; Newcastle is paralegal apprenticeship only",
+   "applyUrl": "https://nortonrosefulbright.com/en-gb/graduates/opportunities/solicitor-apprenticeship",
+   "prep": {
+    "status_note": "Open now. Dates from Legal Cheek; firm page lists none. Legal Cheek describes one practice area for the whole programme, which conflicts with the firm page's annual rotations; check at interview.",
+    "process": [
+     "Online application",
+     "Bespoke gamified online assessment (benchmark)",
+     "Application screening",
+     "Teams video interview with Early Careers",
+     "In-person assessment centre: case study presentation, group negotiation, partner interview"
+    ],
+    "tests": "Bespoke behaviour-based gamified assessment",
+    "requirements": "AAB at A-level (or equivalent incl. BTEC), completed or finishing in 2027; GCSEs five 4s incl. English and Maths (Legal Cheek); no degree; right to work in UK. Up to 4 places, London.",
+    "salary": "£30,000 yr 1, rising yearly to match graduate trainee pay by year 5; NQ £140,000",
+    "questions": [],
+    "why_firm": [
+     "Strong London public M&A and PE: Chambers-ranked for £800m+ corporate/M&A; advised One Equity Partners on £251m Kitwave take-private",
+     "Firm page: 12-month rotations across Corporate, Disputes, Banking plus Compliance/GC in years 1-4; four 6-month seats with possible international secondment in years 5-6",
+     "BPP University LLB (Hons) Law and Legal Practice, one study day a week",
+     "Led the 2022 pledge recognising apprenticeships as an equal route into law"
+    ],
+    "recent": [
+     {
+      "text": "Jan 2026: advised One Equity Partners on c.£251m recommended takeover of Kitwave Group by scheme of arrangement",
+      "url": "https://www.nortonrosefulbright.com/en/news/f6f28e7f/norton-rose-fulbright-advises-one-equity-partners-on-kitwave-group-acquisition"
+     },
+     {
+      "text": "Jan 2026: advised UBS as financial adviser to British Land on c.£150m offer for Life Science REIT",
+      "url": "https://www.legaleraonline.com/amp/global/deal-street/norton-rose-fulbright-advised-on-c-150-million-recommended-offer-for-life-science-reit-983145"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (NRF attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/?p=198971"
+     }
+    ],
+    "tips": "Know the competency framework for scenario questions at partner interview; apprentices say the interview tests commercial thinking and that networking/charity involvement is valued.",
+    "links": [
+     {
+      "label": "Firm solicitor apprenticeship page",
+      "url": "https://nortonrosefulbright.com/en-gb/graduates/opportunities/solicitor-apprenticeship"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=198971"
+     },
+     {
+      "label": "Bright Network 2027 listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/norton-rose-fulbright/solicitor-apprenticeship-programme-london-2027-aqx6"
+     },
+     {
+      "label": "Application journey guide",
+      "url": "https://www.nortonrosefulbright.com/en-gb/graduates/your-application-journey"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travers-smith",
+   "name": "Travers Smith",
+   "pepGbp": 1300000,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "4 (2026 intake)",
+   "salaryText": "£27,000 (2026)",
+   "salaryYear1Gbp": 27000,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "BPP",
+   "notes": "Confirmed: next hiring opens Sept 2027 for a Sept 2028 start. BPP; first-year pay £29k + £3k support payment",
+   "applyUrl": "https://www.traverssmith.com/join-us/solicitor-apprentice-programme/",
+   "prep": null
+  },
+  {
+   "id": "simmons-simmons",
+   "name": "Simmons & Simmons",
+   "pepGbp": 1250000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London, Bristol",
+   "cities": [
+    "London",
+    "Bristol"
+   ],
+   "places": "4",
+   "salaryText": "£32,000",
+   "salaryYear1Gbp": 32000,
+   "opens": "2026-12-01",
+   "deadline": "2027-01-15",
+   "trainingProvider": null,
+   "notes": "Two separate deadlines by office",
+   "applyUrl": "https://www.simmons-simmons.com/en/about-us/careers/early-careers/apprenticeships",
+   "prep": {
+    "status_note": "Open from 1 Dec 2026. London closes 15 Jan 2027; Bristol closes 5 Feb 2027. Short window, so prioritise.",
+    "process": [
+     "Online application (academics)",
+     "Blended assessment: SJT, applied intellect, video questions",
+     "Online assessment: LNAT-style reasoning + short writing task",
+     "Assessment centre: interview, collaboration exercise, inbox task"
+    ],
+    "tests": "Blended assessment (situational judgement + applied intellect + video); LNAT-style online test (comprehension, problem solving, grammar, argument analysis) plus written task",
+    "requirements": "ABB at A-level (or equivalent); GCSEs grade 4+ with at least 6 in Maths and English; school/college leaver.",
+    "salary": "London £32,000 yr 1 (Bristol £29,000) + £1,500 starting bonus; reviewed annually",
+    "questions": [
+     "Video: why a commercial law career at Simmons & Simmons?",
+     "Video: your understanding of the apprentice role",
+     "Video: what motivates you and what you would contribute"
+    ],
+    "why_firm": [
+     "Sector-focused firm (asset management & funds, financial institutions, life sciences, TMT etc.) with an international PE practice from mid-cap to large-cap",
+     "Structure: 3 months business services, three 15-month practice seats, then four 6-month seats alongside trainees; BPP University",
+     "Training contract guaranteed within the apprenticeship; partner mentor for the full six years plus supervisor and buddy",
+     "Innovation focus: Nov 2026 it became the first law firm to meet the LTC4 global AI standard"
+    ],
+    "recent": [
+     {
+      "text": "Nov 2026: advised Liberis management on equity arrangements in Nordic Capital's acquisition of the business",
+      "url": "https://www.simmons-simmons.com/en/about-us/news"
+     },
+     {
+      "text": "Sept 2026: PE team advised GCP on exit of branding agency JKR to Breakwater",
+      "url": "https://www.simmons-simmons.com/deals"
+     }
+    ],
+    "events": [
+     {
+      "name": "London solicitor apprenticeship open day",
+      "date": "2026-12-09",
+      "url": "https://www.simmons-simmons.com/en/about-us/careers/early-careers/apprenticeships"
+     },
+     {
+      "name": "Bristol solicitor apprenticeship open day",
+      "date": "2027-01-13",
+      "url": "https://www.simmons-simmons.com/en/about-us/careers/early-careers/apprenticeships"
+     }
+    ],
+    "tips": "Practise LNAT-style reasoning and grammar for the online test; apprentices cite the firm's innovative outlook and people as reasons they chose it.",
+    "links": [
+     {
+      "label": "Firm apprenticeships page",
+      "url": "https://www.simmons-simmons.com/en/about-us/careers/early-careers/apprenticeships"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://legalcheek.com/solicitor-apprenticeship/simmons-simmons"
+     },
+     {
+      "label": "AllAboutLaw London 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610131318/law-apprenticeships-solicitor-apprenticeship-2027-london-"
+     },
+     {
+      "label": "AllAboutLaw Bristol 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610131313/law-apprenticeships-solicitor-apprenticeship-2027-bristol-"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jones-day",
+   "name": "Jones Day",
+   "pepGbp": 1200000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Historic London paralegal-to-solicitor apprenticeship listing; not on current UK careers pages; probably discontinued",
+   "applyUrl": null,
+   "prep": {
+    "status_note": "NO SOLICITOR APPRENTICESHIP found for London; only graduate training contracts via vac schemes. Drop from 2027 apprenticeship list; revisit post-degree if relevant.",
+    "process": [],
+    "tests": "",
+    "requirements": "Graduate route only: minimum 2:1 degree; trainees recruited exclusively via vacation schemes.",
+    "salary": "No apprenticeship. (Trainees: £60,000 Y1.)",
+    "questions": [],
+    "why_firm": [
+     "Strong London M&A and mid-market private equity practice (e.g. Aurelius on The Body Shop, Inflexion deals)",
+     "Non-rotational training contract — trainees seek work across practices rather than fixed seats"
+    ],
+    "recent": [
+     {
+      "text": "Hired two infrastructure finance partners in London (Feb 2026)",
+      "url": "https://news.bloomberglaw.com/business-and-practice/jones-day-adds-pair-of-infrastructure-finance-partners-in-london"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "LawCareers.Net firm profile",
+      "url": "https://www.lawcareers.net/Solicitors/Jones-Day"
+     },
+     {
+      "label": "Bright Network vacation scheme 2026/27",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/jones-day/summer-vacation-scheme-202627-tc-29"
+     }
+    ]
+   }
+  },
+  {
+   "id": "addleshaw-goddard",
+   "name": "Addleshaw Goddard",
+   "pepGbp": 1100000,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "Leeds, Manchester",
+   "cities": [
+    "Manchester",
+    "Leeds"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not stated",
+   "salaryYear1Gbp": null,
+   "opens": "2026-12-07",
+   "deadline": "2027-01-29",
+   "trainingProvider": "BPP University",
+   "notes": "Uptree 'register your interest' listing for Sept 2027 start; predicted AAB; Paralegal L3 route also feeds in",
+   "applyUrl": "https://earlycareers.addleshawgoddard.com/careers/apprenticeships/",
+   "prep": {
+    "status_note": "Opens 7 Dec 2026, closes 29 Jan 2027. Leeds or Manchester only (relocation needed from Essex). Strongest M&A/PE fit in this group.",
+    "process": [
+     "Eligibility screening",
+     "Registration form + online tests",
+     "Recorded voice interview (2-3 questions, 30 sec prep, 90 sec answers)",
+     "In-person assessment centre: interview, in-tray exercise, group exercise"
+    ],
+    "tests": "Workplace Scenario Assessment (situational judgement) and Critical Thinking Test",
+    "requirements": "ABB at A-level (predicted or achieved) or equivalent; five GCSEs at 4+ incl. English and Maths. Must not hold a degree; right to work in UK. Extenuating circumstances considered.",
+    "salary": "£23,000 yr 1, then £25k, £27k, £30k, £33k, £36k by yr 6 (Legal Cheek)",
+    "questions": [],
+    "why_firm": [
+     "Top-tier mid-market private equity practice: Mergermarket British PE Awards 2025 Legal Adviser of the Year; advised 8 of 10 most active UK & Ireland investors",
+     "Apprentices rotate yearly through the Transaction Services Team supporting corporate, finance, real estate and disputes; then four 6-month trainee seats",
+     "Possible international secondments (Dubai, Oman, Singapore, Paris) in final years; BPP LLB with one study day a week",
+     "Values: quality, imagination, impact; based in Leeds or Manchester"
+    ],
+    "recent": [
+     {
+      "text": "16 Nov 2026: advised ICG on its investment in Churchill Group (private equity)",
+      "url": "https://www.addleshawgoddard.com/en/news/2026/ag-advises-icg-investment-churchill-group/"
+     },
+     {
+      "text": "6 Nov 2026: hired three private equity partners in London to boost PE and M&A",
+      "url": "https://www.addleshawgoddard.com/en/news/2026/ag-boosts-private-equity-platform-three-partner-team-hire/"
+     }
+    ],
+    "events": [],
+    "tips": "Apply at least a week early: form closes 1pm on deadline day and tests must be done by 11:59pm. Only one location/position per year. Apprentices say discipline with the weekly study day matters.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/addleshaw-goddard/"
+     },
+     {
+      "label": "AG early careers apply page",
+      "url": "https://earlycareers.addleshawgoddard.com/apply"
+     },
+     {
+      "label": "Uptree register-interest listing (Sept 2027)",
+      "url": "https://uptree.co/opportunities/addleshaw-goddard/141841220/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k-l-gates",
+   "name": "K&L Gates",
+   "pepGbp": 1100000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "London TC and Legal Work Placement only",
+   "applyUrl": "https://klgates.com/uk-trainee-solicitor",
+   "prep": null
+  },
+  {
+   "id": "walker-morris",
+   "name": "Walker Morris",
+   "pepGbp": 1100000,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "Leeds",
+   "cities": [
+    "Leeds"
+   ],
+   "places": "About 2 (every other year)",
+   "salaryText": "£20,000",
+   "salaryYear1Gbp": 20000,
+   "opens": "2027-01-08",
+   "deadline": "2027-03-16",
+   "trainingProvider": "BPP",
+   "notes": "Recruits every other year; scheme 'will open again in 2027'; firm timeline wording conflicts on opening month",
+   "applyUrl": "https://graduates.walkermorris.co.uk/application-process/",
+   "prep": {
+    "status_note": "Recruits only every other year; Sept 2027 is an intake year (start 6 Sept 2027). Site gives 19 Mar 2027 close but a countdown shows 16 Mar, so treat 16 Mar as the safe deadline. Leeds only.",
+    "process": [
+     "Online application (via AllHires)",
+     "Application review (April)",
+     "SHL cognitive assessment (April/May)",
+     "Insight day: group task, written task, speed networking (May/June)",
+     "Two-day work experience (June/July)",
+     "Conditional offer"
+    ],
+    "tests": "SHL cognitive assessment: numerical, deductive and inductive reasoning",
+    "requirements": "Three A-levels (equivalent to 120 UCAS points); five GCSEs at 9-4 incl. English and Maths. No prior legal experience needed.",
+    "salary": "£20,000 yr 1, £24,000 yr 2, £26,228 yr 3, £27,228 yr 4, £34,000 yr 5, £37,000 yr 6",
+    "questions": [
+     "Firm's forms explore why you considered law and why you suit Walker Morris (reported for TC; apprenticeship form asks about you, interest in law, why WM)"
+    ],
+    "why_firm": [
+     "Single-site Leeds firm with national/international reach; Corporate team did 30+ deals worth over £1.5bn in H1 2026",
+     "Strong private equity practice (over £4bn of deals in 2025) and mid-market M&A",
+     "Fully funded BPP LLB plus SQE1/2 with weekly study time; small cohort recruited every other year",
+     "Looks for motivation, potential and willingness to learn over legal experience"
+    ],
+    "recent": [
+     {
+      "text": "Advised Endless on sale of Hovis to Associated British Foods; CMA Phase 2 clearance June 2026",
+      "url": "https://www.walkermorris.co.uk/news/walker-morris-advises-endless-on-completion-of-hovis-group-merger/"
+     },
+     {
+      "text": "H1 2026: Corporate team advised on 30+ deals worth over £1.5bn across 20+ jurisdictions",
+      "url": "https://www.walkermorris.co.uk/?p=39376"
+     }
+    ],
+    "events": [],
+    "tips": "Tailor the application specifically to Walker Morris. Test score is reviewed alongside the application by partners, not used alone.",
+    "links": [
+     {
+      "label": "How to secure a solicitor apprenticeship (timeline)",
+      "url": "https://graduates.walkermorris.co.uk/?p=1635"
+     },
+     {
+      "label": "Solicitor apprenticeship FAQs (salary, requirements)",
+      "url": "https://graduates.walkermorris.co.uk/?p=1890"
+     },
+     {
+      "label": "Chambers Student firm profile",
+      "url": "https://chambers.com/student/law-firm/walker-morris"
+     }
+    ]
+   }
+  },
+  {
+   "id": "winston-taylor",
+   "name": "Winston Taylor",
+   "pepGbp": 1100000,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "London, Liverpool",
+   "cities": [
+    "London",
+    "Liverpool"
+   ],
+   "places": "2",
+   "salaryText": "£30,500 (London)",
+   "salaryYear1Gbp": 30500,
+   "opens": "2027-01-05",
+   "deadline": "2027-02-26",
+   "trainingProvider": "University of Law",
+   "notes": "Former Taylor Wessing UK; launched 2023; open evenings 8 and 10 Feb 2027",
+   "applyUrl": "https://earlytalent.taylorwessing.com/inspiring-minds-limitless-potential-2025/how-to-apply",
+   "prep": {
+    "status_note": "Not yet open: opens 5 Jan 2027, closes 26 Feb 2027. Only 2 places. Application page still under Taylor Wessing branding.",
+    "process": [
+     "Application form (Rare contextual recruitment)",
+     "Online verbal reasoning and critical thinking test",
+     "In-person assessment centre with HR interview"
+    ],
+    "tests": "Verbal reasoning and critical thinking test",
+    "requirements": "AAB at A level; 7 GCSEs at grade 6+ with English and Maths at grade 7+; school leavers; offices in London and Liverpool",
+    "salary": "£30,500 yr1, £32,500 yr2, £37,000 yr3, £44,000 yr4, £56,000 yr5, £61,000 yr6 (London)",
+    "questions": [],
+    "why_firm": [
+     "New transatlantic firm from Winston & Strawn + Taylor Wessing UK merger, launched June 2026 (1,400+ lawyers)",
+     "Strong in tech, life sciences and fast-growth/innovation clients alongside transactions",
+     "Eight seats: annual rotations years 1-4, then four six-month trainee seats; international/client secondments in final two years",
+     "University of Law degree; two places a year across London and Liverpool"
+    ],
+    "recent": [
+     {
+      "text": "Winston Taylor launched 1 June 2026 after partners approved the merger in January",
+      "url": "https://news.bloomberglaw.com/antitrust/winston-taylor-debuts-after-closing-big-law-transatlantic-merger"
+     },
+     {
+      "text": "Advised on Frasers Group's ~£40m purchase of Harvey Nichols out of administration (Aug 2026)",
+      "url": "https://www.globallegalpost.com/law-firms/linklaters-1364850941/news"
+     }
+    ],
+    "events": [
+     {
+      "name": "In-person open evening, London (apply by 22 Jan 2027)",
+      "date": "2027-02-08",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprentice-person-open-evening-8-february-2027-255131"
+     },
+     {
+      "name": "Online open evening (apply by 8 Feb 2027)",
+      "date": "2027-02-10",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprentice-person-open-evening-10-february-2027-255133"
+     }
+    ],
+    "tips": "Firm strongly encourages attending an open evening before applying; apprentices value hands-on learning, so show you want practical responsibility. Practise verbal reasoning tests.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/winston-taylor/"
+     },
+     {
+      "label": "Bright Network 2027 listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/winston-taylor/solicitor-apprenticeship-program-2027"
+     },
+     {
+      "label": "In-person open evening 8 Feb 2027",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprentice-person-open-evening-8-february-2027-255131"
+     },
+     {
+      "label": "LawCareers.Net firm profile",
+      "url": "https://www.lawcareers.net/Solicitors/Winston-Taylor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "shoosmiths",
+   "name": "Shoosmiths",
+   "pepGbp": 1040000,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": "Birmingham, Leeds, London",
+   "cities": [
+    "London",
+    "Birmingham",
+    "Leeds"
+   ],
+   "places": "About 2",
+   "salaryText": "£28,000 London / £25,000 regional",
+   "salaryYear1Gbp": 28000,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "2026 window ran 4 Dec 2025-15 Feb 2026, so a similar 2027 window is likely but unverified; City Century member",
+   "applyUrl": "https://www.shoosmiths.com/careers/emerging-talent/solicitor-apprenticeship",
+   "prep": {
+    "status_note": "NO September 2027 intake: Shoosmiths has paused all emerging talent recruitment for the 2026/27 cycle while redesigning programmes; relaunch expected Autumn 2027. Sign up to the mailing list only.",
+    "process": [],
+    "tests": "",
+    "requirements": "ABB at A-level; five GCSEs at 4+ incl. English and Maths (Legal Cheek)",
+    "salary": "£22,000 yr 1 (2026 intake listing on TargetJobs)",
+    "questions": [],
+    "why_firm": [
+     "Three core divisions: real estate, corporate, advisory; work spans commercial, banking & finance, IP, employment",
+     "Rotation across teams; 80% work / 20% study with BPP; City Century member",
+     "Fast-growing national firm (£221.4m turnover 2025/26); apprentices in Birmingham, Leeds, London"
+    ],
+    "recent": [
+     {
+      "text": "Turnover reached £221.4m in 2025/26",
+      "url": "https://targetjobs.co.uk/employers/shoosmiths/insider-reviews-graduates/pro-bono"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (Shoosmiths attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/shoosmiths"
+     }
+    ],
+    "tips": "Firm assesses applications holistically: grades plus answers to its questions.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/shoosmiths-solicitor-apprenticeship/"
+     },
+     {
+      "label": "LawCareers.Net note on paused 2026/27 cycle",
+      "url": "https://www.lawcareers.net/Solicitors/Detail.aspx?r=3332"
+     },
+     {
+      "label": "Shoosmiths emerging talent FAQs",
+      "url": "https://www.shoosmiths.com/careers/emerging-talent/faqs"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bclp",
+   "name": "BCLP",
+   "pepGbp": 1020000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Manchester, Southampton",
+   "cities": [
+    "Manchester",
+    "Southampton"
+   ],
+   "places": "3-4 Manchester; 2 Southampton (two-year cycle)",
+   "salaryText": "£20,000",
+   "salaryYear1Gbp": 20000,
+   "opens": "September (annual)",
+   "deadline": "March (annual)",
+   "trainingProvider": null,
+   "notes": "Entry is a 2-year legal apprenticeship then progression to the solicitor apprenticeship; window from Chambers Student general description, 2027 dates unverified",
+   "applyUrl": "https://trainee.bclplaw.com/apply-now",
+   "prep": {
+    "status_note": "Paralegal-first route: you apply for a 2-year legal apprenticeship, then progress to the solicitor apprenticeship. Manchester (3-4/yr) or Southampton (2 places on a 2-year cycle). Historically opens Sept, closes March; 2027 dates not confirmed online.",
+    "process": [
+     "Online application",
+     "Telephone interview",
+     "Written assessment",
+     "Assessment centre: group exercise and final interview (Manchester or Southampton office)"
+    ],
+    "tests": "",
+    "requirements": "Studying for or completed GCSEs and A-levels; specific grades not found",
+    "salary": "£20,000 starting (Chambers Student 2026 review)",
+    "questions": [],
+    "why_firm": [
+     "Real estate powerhouse with strong commercial practice; UK revenue up 16% in 2025 on corporate, real estate funds and disputes work",
+     "Rotation every 6-12 months in yrs 1-2, two years in one team in yrs 3-4, then trainee rotations in yrs 5-6 with secondment options",
+     "BPP delivers training; buddy system, monthly knowledge sessions and 1:1s with apprenticeship manager",
+     "Award-winning scheme running since 2015 in Manchester, Southampton since 2022"
+    ],
+    "recent": [
+     {
+      "text": "Feb 2026: UK revenue rose 16% to $306m in 2025",
+      "url": "https://www.law360.co.uk/articles/2438857"
+     }
+    ],
+    "events": [],
+    "tips": "Legal experience not needed: show organisation, prioritisation and communication with specific examples, and use part-time job skills. Know BCLP's clients, practice areas and values.",
+    "links": [
+     {
+      "label": "Chambers Student solicitor apprenticeship profile",
+      "url": "https://www.chambersstudent.co.uk/where-to-start/solicitor-apprenticeships/solicitor-apprenticeship-profile-bclp/"
+     },
+     {
+      "label": "BCLP regional opportunities",
+      "url": "https://trainee.bclplaw.com/opportunities–ukregionaloffices"
+     },
+     {
+      "label": "GetMyFirstJob BCLP apprenticeship page",
+      "url": "https://getmyfirstjob.co.uk/Discover/Employers/VirtualWorld/271/bclp/solicitor-apprenticeship"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fladgate",
+   "name": "Fladgate",
+   "pepGbp": 1000000,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "Up to 6",
+   "salaryText": "£25,000",
+   "salaryYear1Gbp": 25000,
+   "opens": "2026-09-24",
+   "deadline": "2026-11-29",
+   "trainingProvider": "University of Law",
+   "notes": "Minimum BBC; closed 29 Nov 2026",
+   "applyUrl": "https://www.legalcheek.com/solicitor-apprenticeship/fladgate-solicitor-apprenticeship/",
+   "prep": null
+  },
+  {
+   "id": "stephenson-harwood",
+   "name": "Stephenson Harwood",
+   "pepGbp": 1000000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London (assumed)",
+   "cities": [
+    "London"
+   ],
+   "places": "5",
+   "salaryText": "£30,000",
+   "salaryYear1Gbp": 30000,
+   "opens": "2026-10-05",
+   "deadline": "2027-02-15",
+   "trainingProvider": null,
+   "notes": "Office not verified on firm site",
+   "applyUrl": "https://www.stephensonharwood.com/careers/early-careers/london/solicitor-apprenticeships",
+   "prep": {
+    "status_note": "Open now; closes 10:00am GMT 15 Feb 2027 (morning deadline). Selection stages not published.",
+    "process": [],
+    "tests": "",
+    "requirements": "Excellent academic record (no grades published for apprenticeship); Year 13 or beyond; not open to degree holders.",
+    "salary": "£30,000 yr 1 + £5,000 starting grant; rises £5,000 every year",
+    "questions": [],
+    "why_firm": [
+     "Busy mid-market private equity and corporate team; apprentices work on M&A and financial litigation",
+     "Annual rotations in yrs 1-4, then 6-month seats with trainees in yrs 5-6; buddy and mentor",
+     "BPP Law School; optional client and international secondments (Dubai, Hong Kong, Paris, Singapore, Seoul)",
+     "Looks for: absorbing information fast with attention to detail, communication, ambition/resilience, willingness to challenge"
+    ],
+    "recent": [
+     {
+      "text": "Jul 2026: advised Trafalgar Entertainment on acquiring London Theatre Company",
+      "url": "https://www.stephensonharwood.com/news/stephenson-harwood-advises-trafalgar-entertainment-on-acquisition-of-london-theatre-company/"
+     },
+     {
+      "text": "Nov 2026: advised accountancy firm Chavereys on its combination with Burgess Hodgson",
+      "url": "https://www.stephensonharwood.com/news/stephenson-harwood-advises-chavereys-on-its-combination-with-burgess-hodgson/"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (SH attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/stephenson-harwood/"
+     }
+    ],
+    "tips": "Apprentices cite the salary and the firm's support as big draws; frame answers around the four characteristics the firm lists.",
+    "links": [
+     {
+      "label": "Firm solicitor apprenticeship page",
+      "url": "https://www.stephensonharwood.com/careers/early-careers/london/solicitor-apprenticeships"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/stephenson-harwood/"
+     },
+     {
+      "label": "TargetJobs 2027 listing",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeships-2027-259009"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2609301053/law-apprenticeships-solicitor-apprenticeships-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cms",
+   "name": "CMS",
+   "pepGbp": 977963,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "London (2027 intake expected); normally also Bristol, Sheffield, Manchester",
+   "cities": [
+    "London",
+    "Manchester",
+    "Bristol",
+    "Sheffield"
+   ],
+   "places": "15",
+   "salaryText": "£30,000 London (£27,000 Sheffield/Manchester; £28,000 Bristol)",
+   "salaryYear1Gbp": 30000,
+   "opens": "2027-02-08",
+   "deadline": "2027-02-28",
+   "trainingProvider": "University of Law",
+   "notes": "Largest intake on the list; 2027 intake expected to be London-based",
+   "applyUrl": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-250773",
+   "prep": {
+    "status_note": "Not yet open. Opens 8 Feb, closes 28 Feb 2027 (Legal Cheek); 2027 intake expected in London. Apply via CMS Emerging Talent site (not captured; TargetJobs link used). Process stages not published.",
+    "process": [],
+    "tests": "",
+    "requirements": "5 GCSEs incl. Maths and English at 4/C+; three A-levels at C or above (CCC); equivalents considered; career changers welcome.",
+    "salary": "London £30k yr 1, £32k, £35k, £40k, £50k, £55k by yr 6 (Bristol £28k yr 1; Sheffield/Manchester £27k)",
+    "questions": [],
+    "why_firm": [
+     "Mergermarket's top M&A firm in Europe by deal count; strong UK mid-market corporate and PE",
+     "Up to eight seats: annual rotations in yrs 1-4, then 6-month TC-style seats with SQE; secondments (e.g. in-house banking)",
+     "University of Law LLB in Legal Practice and Skills; supervisors, mentors, buddies and an Emerging Talent team",
+     "Large cohort (around 15 a year) gives strong peer network; London HQ above Cannon Street"
+    ],
+    "recent": [
+     {
+      "text": "Mar 2026: advised Savills on its $1.1bn acquisition of real estate investment bank Eastdil Secured",
+      "url": "https://cms.law/en/gbr/news-information/cms-advises-savills-on-1-112.5m-acquisition-of-eastdil-secured"
+     },
+     {
+      "text": "Mar 2026: advised Access Bank UK on its acquisition of Zempler Bank",
+      "url": "https://cms.law/en/gbr/news-information/cms-advises-access-bank-on-strategic-acquisition-of-zempler-bank"
+     }
+    ],
+    "events": [],
+    "tips": "Window is only about three weeks in February, so register interest now and draft answers in advance.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/cms"
+     },
+     {
+      "label": "Legal 500 Future Lawyers apprentice profile",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/cms"
+     },
+     {
+      "label": "2027 register interest (Higherin)",
+      "url": "https://higherin.com/jobs/43257/cms/register-your-interest-solicitor-degree-apprenticeship-2027-england-wales-northern-ireland"
+     },
+     {
+      "label": "TargetJobs listing",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-250773"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fieldfisher",
+   "name": "Fieldfisher",
+   "pepGbp": 975000,
+   "scheme": "Yes",
+   "status2027": "Unknown",
+   "officesText": "Birmingham, London, Manchester",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not stated",
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "2027 dates, places and current salary not found",
+   "applyUrl": "https://www.fieldfisher.com/en/careers/graduates",
+   "prep": {
+    "status_note": "No 2027 solicitor apprenticeship dates, salary or grade requirements found online; offices London, Manchester, Birmingham. Check the careers page or contact early careers directly.",
+    "process": [],
+    "tests": "",
+    "requirements": "",
+    "salary": "",
+    "questions": [],
+    "why_firm": [
+     "European firm (£398m revenue) strong in tech, financial services, energy, life sciences; apprentices in banking, disputes and other teams",
+     "First four years in one team, then trainee-style seat rotations; University of Law delivers the study",
+     "International secondments (Silicon Valley, Berlin, Vienna) and client secondments in final years",
+     "Apprentices describe a friendly culture with reasonable hours"
+    ],
+    "recent": [
+     {
+      "text": "Revenue up 4% to £398m in year to Mar 2026; double-digit growth in employment, PI and real estate",
+      "url": "https://www.fieldfisher.com/en/insights/fieldfisher-s-2025-2026-financial-results-growth-in-a-year-of-transformation-and-investment"
+     }
+    ],
+    "events": [],
+    "tips": "Research the specific apprenticeship as structures differ by firm; be authentic and committed; time management is key for SQE study.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=198728"
+     },
+     {
+      "label": "Fieldfisher Future Lawyer Programmes",
+      "url": "https://www.fieldfisher.com/en/careers/earlycareers/future-lawyer-programmes"
+     },
+     {
+      "label": "Higherin apprentice review",
+      "url": "https://higherin.com/review/70085/fieldfisher-llp/solicitor-apprentice"
+     }
+    ]
+   }
+  },
+  {
+   "id": "withers",
+   "name": "Withers",
+   "pepGbp": 903000,
+   "scheme": "Unconfirmed",
+   "status2027": "No 2027 intake",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "BPP (historic)",
+   "notes": "Not recruiting in 2025; UK page still describes the programme but gives no 2026/27 dates; last gov.uk vacancy closed March 2023",
+   "applyUrl": "https://withersworldwide.com/en-gb/careers/students-and-graduates/united-kingdom/apprenticeships",
+   "prep": {
+    "status_note": "NO CONFIRMED 2027 INTAKE: apprenticeship page still says applications closed and no 2025 recruitment; no 2027 vacancy found. Check witherscareers.com or email early talent before investing time. Low fit for M&A/PE interest.",
+    "process": [],
+    "tests": "",
+    "requirements": "Not published for 2027. London office; one study day a week at University of Law (LLB in Legal Practice and Skills in years 1-4).",
+    "salary": "Not published.",
+    "questions": [],
+    "why_firm": [
+     "Global private client specialist (wealth, tax, family, trusts) — limited M&A/PE focus",
+     "Pioneer of solicitor apprenticeships (since 2017); new CEO Ceri Vokes was training partner at launch",
+     "Apprentices work on day-to-day trainee-style tasks in London"
+    ],
+    "recent": [
+     {
+      "text": "Ceri Vokes became CEO on 1 July 2026, succeeding Margaret Robertson after ~25 years",
+      "url": "https://www.globallegalpost.com/law-firms/withers-442760666/news"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "Withers UK students and graduates",
+      "url": "https://www.withersworldwide.com/en-gb/careers/students-and-graduates/united-kingdom"
+     },
+     {
+      "label": "Apprentice-to-associate story (Sabrina Saber)",
+      "url": "https://www.withersworldwide.com/en-gb/insight/read/success-in-our-solicitor-apprentice-scheme-sabrina-saber"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dac-beachcroft",
+   "name": "DAC Beachcroft",
+   "pepGbp": 800000,
+   "scheme": "Other",
+   "status2027": "Unknown",
+   "officesText": "England & Wales offices (paralegal apprenticeship)",
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "BPP (graduate route)",
+   "notes": "School leavers join a Level 3 paralegal apprenticeship with possible progression to solicitor apprenticeship; separate graduate solicitor apprenticeship",
+   "applyUrl": "https://www.dacbeachcroft.com/en/Work-with-us/Early-Talent/Apprenticeships",
+   "prep": {
+    "status_note": "Paralegal-first route (Level 3); progression to solicitor apprenticeship is possible but not guaranteed. 2027 vacancy dates not found; check the firm's vacancy portal.",
+    "process": [],
+    "tests": "",
+    "requirements": "Legal apprenticeships: at least three A-levels (96 UCAS) and five GCSEs at 4/C+ incl. English and Maths.",
+    "salary": "Not published.",
+    "questions": [],
+    "why_firm": [
+     "Two-year Level 3 paralegal apprenticeship with BPP, then possible move to Level 7 solicitor apprenticeship",
+     "Strengths in insurance, health and real estate; corporate team advises on insurance M&A and restructurings",
+     "Growing internationally: new Dubai office and US expansion in 2026",
+     "Weekly study day plus supervisor, buddy and Early Talent support"
+    ],
+    "recent": [
+     {
+      "text": "May 2026: launched in Dubai with three insurance partners from Clyde & Co",
+      "url": "https://www.globallegalpost.com/law-firms/dac-beachcroft-949972898/news"
+     },
+     {
+      "text": "Aug 2026: hired three cyber partners from RPC to expand Cyber & Data Risk",
+      "url": "https://www.dacbeachcroft.com/fr/Who-we-are/News/DAC-Beachcroft-significantly-expands-Cyber-team-hiring-three-Cyber-partners"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "DAC Beachcroft Early Talent",
+      "url": "https://www.dacbeachcroft.com/en/Work-with-us/Early-Talent"
+     },
+     {
+      "label": "LawCareers.Net DAC Beachcroft profile",
+      "url": "https://www.lawcareers.net/Solicitors/DAC-Beachcroft"
+     }
+    ]
+   }
+  },
+  {
+   "id": "osborne-clarke",
+   "name": "Osborne Clarke",
+   "pepGbp": 800000,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "Bristol, London, Reading",
+   "cities": [
+    "London",
+    "Bristol",
+    "Reading"
+   ],
+   "places": "10",
+   "salaryText": "£29,500 London / £26,550 Reading / £25,500 Bristol",
+   "salaryYear1Gbp": 29500,
+   "opens": "2027-02",
+   "deadline": null,
+   "trainingProvider": "BPP University",
+   "notes": "Firm will accept 2027 cohort applications from February 2027; first cohort 2018",
+   "applyUrl": "https://www.osborneclarke.com/solicitor-apprenticeship",
+   "prep": {
+    "status_note": "2027 applications open February 2027; closing date not published (2024 cycle closed early March). London office is the closest option.",
+    "process": [
+     "Online application (incl. 200-word motivation answer)",
+     "Assessment centre: group discussion, verbal reasoning test, partner interview, networking with apprentices"
+    ],
+    "tests": "Verbal reasoning test at assessment centre (firm links SHL practice tests)",
+    "requirements": "ABB at A-level (predicted or achieved); GCSE requirement not stated",
+    "salary": "Starting £29,500 London, £26,550 Reading, £25,500 Bristol; final two years paid at trainee rates",
+    "questions": [
+     "Why do you want this apprenticeship? (200 words)"
+    ],
+    "why_firm": [
+     "Rotations across Business Transactions (Corporate, Commercial), Projects/Real Estate/Finance, Litigation and Advisory",
+     "Busy tech-focused corporate practice: frequent PE exits, VC rounds and AIM deals",
+     "BPP LLB in Legal Practice, one day a week; line manager in each team plus apprentice buddy",
+     "Forward-thinking, innovation-led culture; Legal Technology Team of the Year 2026"
+    ],
+    "recent": [
+     {
+      "text": "Jul 2026: advised Southern Communications Group on sale to Providence Equity Partners",
+      "url": "https://www.osborneclarke.com/news?paged=10"
+     },
+     {
+      "text": "Jul 2026: advised Covelya Group on CAD $615m sale to Kraken Robotics",
+      "url": "https://www.osborneclarke.com/news?paged=6"
+     }
+    ],
+    "events": [
+     {
+      "name": "Virtual work experience (Years 11-13)",
+      "date": "2027-02-18",
+      "url": "https://www.osborneclarke.com/solicitor-apprenticeship"
+     },
+     {
+      "name": "Open evening London",
+      "date": "2027-02-09",
+      "url": "https://www.osborneclarke.com/solicitor-apprenticeship"
+     },
+     {
+      "name": "Legal Cheek sixth-former insight session (OC attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/osborne-clarke/"
+     }
+    ],
+    "tips": "Work experience section counts non-legal jobs; opt into Rare contextual system if relevant. Practise verbal reasoning beforehand.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/osborne-clarke/"
+     },
+     {
+      "label": "Legal 500 Future Lawyers apprentice profile",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/osborne-clarke"
+     },
+     {
+      "label": "OC 2026 Apprentice Yearbook",
+      "url": "https://www.osborneclarke.com/system/files/documents/26/02/11/Osborne-Clarke-2026-Apprentice-Yearbook-2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hfw",
+   "name": "HFW",
+   "pepGbp": 779000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London (assumed)",
+   "cities": [
+    "London"
+   ],
+   "places": "2",
+   "salaryText": "£27,000",
+   "salaryYear1Gbp": 27000,
+   "opens": "2026-10-01",
+   "deadline": "2027-01-14",
+   "trainingProvider": null,
+   "notes": "Office not verified on firm site",
+   "applyUrl": "https://hfw.com/careers/early-careers/early-careers-london/early-careers-solicitor-apprenticeship/",
+   "prep": {
+    "status_note": "Open now; closes 11:59pm 14 Jan 2027. Weaker fit for an M&A/PE focus given contentious, sector-led practice.",
+    "process": [],
+    "tests": "",
+    "requirements": "BBB at A-level; seven GCSEs at 4+ incl. English and Maths (Legal Cheek). London only, about 2 places a year.",
+    "salary": "£27,000 yr 1, £28,500 yr 2; £52,000 yr 6 (Legal Cheek)",
+    "questions": [],
+    "why_firm": [
+     "Sector-focused, disputes-led firm: shipping, aviation, commodities, insurance, construction; less of a pure M&A/PE fit",
+     "Ten seats incl. three business-services seats, two years in Aerospace/Shipping, and a guaranteed 6-month international secondment (e.g. Singapore, Monaco, Hong Kong)",
+     "University of Law LLB (one virtual study day a week), then SQE and joining the training contract",
+     "Firm describes culture as collaborative, creative and entrepreneurial"
+    ],
+    "recent": [
+     {
+      "text": "2026: London office added six partners in 2026 (aviation, ship finance, yachts/jets)",
+      "url": "https://www.hfw.com/?p=91930"
+     },
+     {
+      "text": "Nov 2026: ranked again by The Times as a leading UK commercial disputes practice",
+      "url": "https://www.hfw.com/?p=95197"
+     }
+    ],
+    "events": [],
+    "tips": "No prior knowledge of HFW's sectors needed, but show interest in international trade and pragmatism; apprentices report a respected study day.",
+    "links": [
+     {
+      "label": "Firm solicitor apprenticeship page",
+      "url": "https://hfw.com/careers/early-careers/early-careers-london/early-careers-solicitor-apprenticeship/"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=205186"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610201332/law-apprenticeships-solicitor-apprenticeship-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bevan-brittan",
+   "name": "Bevan Brittan",
+   "pepGbp": 750000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Bristol, Birmingham, Leeds",
+   "cities": [
+    "Birmingham",
+    "Leeds",
+    "Bristol"
+   ],
+   "places": "Not disclosed",
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": "2027-01-08",
+   "trainingProvider": "University of Law",
+   "notes": "Recruiting since 2015; initial programme before Level 7 starts in January",
+   "applyUrl": "https://www.bevanbrittan.com/careers/opportunities/solicitor-apprenticeships/",
+   "prep": {
+    "status_note": "Closes 8 Jan 2027 (AllAboutLaw); open now. Programme starts with a Head Start placement in October and the L7 apprenticeship in January, so start is not a standard September. Little M&A/PE focus.",
+    "process": [
+     "Online application",
+     "Video interview",
+     "Online written task",
+     "Assessment centre"
+    ],
+    "tests": "",
+    "requirements": "ABB at A-level and GCSEs at 9-4 (A*-C), or equivalent. No law study needed. One vacancy per cycle.",
+    "salary": "Not published; tuition and exam fees paid by firm",
+    "questions": [],
+    "why_firm": [
+     "Public sector and health specialist: NHS, local government, social housing, clinical negligence",
+     "Starts with an 11-week Business Support 'Head Start' placement, then Level 7 apprenticeship with a legal team; up to four further departments after year 4",
+     "University of Law degree, one study day a week; recruiting apprentices since 2015",
+     "Culture praised for values, friendliness and work-life balance; offices Bristol, Birmingham, Leeds"
+    ],
+    "recent": [
+     {
+      "text": "Record 2025-26 results: revenue up 17% to £101.2m",
+      "url": "https://www.legalcheek.com/2026/07/top-law-firms-first-wave-of-financial-results-mostly-positive/"
+     }
+    ],
+    "events": [],
+    "tips": "Applications screened on a rolling basis, so apply early. Answer the exact question, use varied (not just legal) examples, keep answers concise and your own.",
+    "links": [
+     {
+      "label": "AllAboutLaw 2027 Solicitor Apprenticeship listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610121545/law-apprenticeships-2027-solicitor-apprenticeship"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/bevan-brittan/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pinsent-masons",
+   "name": "Pinsent Masons",
+   "pepGbp": 740000,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": "Varies by year (2026: Birmingham, Leeds, London); 2027 not confirmed",
+   "cities": [
+    "London",
+    "Birmingham",
+    "Leeds"
+   ],
+   "places": "5",
+   "salaryText": "£29,250 (2026: £28,350 London / £25,200 regions)",
+   "salaryYear1Gbp": 29250,
+   "opens": "Autumn 2026",
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "Firm said 2027 applications open autumn 2026; deadline and offices not found - check firm site now",
+   "applyUrl": "https://www.pinsentmasons.com/careers/early-talent/england/apprenticeships/solicitor",
+   "prep": {
+    "status_note": "NO 2027 INTAKE: firm page states it is not recruiting solicitor apprentices for a 2027 start and to check back from autumn 2027. (An older en-gb page version still says 2027 applications open autumn 2026 — the current notice overrides it.) Drop from 2027 list.",
+    "process": [
+     "Registration and application form",
+     "Online blended assessment",
+     "In-person assessment centre (interview, business simulation, case study)",
+     "Offer"
+    ],
+    "tests": "Online blended assessment: situational judgement questions, short written exercise, two video questions",
+    "requirements": "ABB (or 128 UCAS points) in one sitting, no resits; seven GCSEs at grade 5+ incl. Maths and English in one sitting; Year 13 or school leaver, no degree; right to work in UK, no sponsorship.",
+    "salary": "Starting £26,400 / £29,250 depending on office (firm page and Legal Cheek disagree which is London); Legal Cheek: London Y5 £54,000, Y6 £59,000.",
+    "questions": [],
+    "why_firm": [
+     "Full-service international firm with strong UK-wide corporate/M&A, infrastructure and energy practices",
+     "Apprentices join the trainee cohort for the final two years (two long rotations in years 1-4, then four six-month seats)",
+     "Early adopter of legal AI (strategic partnership with Legora, 2026)"
+    ],
+    "recent": [
+     {
+      "text": "Advised HEINEKEN UK on buying 304 pubs from Stonegate Group (Nov 2026)",
+      "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-heineken-uk-on-acquisition-of-304-pubs-from-stonegate-group"
+     },
+     {
+      "text": "Advised Huel on its landmark deal with Danone (Mar 2026)",
+      "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-huel-on-landmark-deal-with-danone"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (Pinsent Masons attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/pinsent-masons/"
+     }
+    ],
+    "tips": "Apprentices stress self-motivation, thorough research and expecting some evenings/weekends around exams.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/pinsent-masons/"
+     },
+     {
+      "label": "Paralegal apprenticeship page",
+      "url": "https://www.pinsentmasons.com/en-gb/careers/early-talent/england/apprenticeships/paralegal"
+     }
+    ]
+   }
+  },
+  {
+   "id": "clyde-co",
+   "name": "Clyde & Co",
+   "pepGbp": 739000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Manchester (Casualty/marine team only)",
+   "cities": [
+    "Manchester"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not stated (Guildford 2026: £25,000)",
+   "salaryYear1Gbp": 25000,
+   "opens": null,
+   "deadline": "2027-02-11",
+   "trainingProvider": "University of Law",
+   "notes": "Only solicitor apprenticeship is in Manchester Casualty team",
+   "applyUrl": "https://careers.clydeco.com/en/early-careers/united-kingdom/england/apprenticeships/solicitor-apprenticeship-programme/",
+   "prep": {
+    "status_note": "Only solicitor apprenticeship is the Casualty programme in MANCHESTER (FAQ) — weak fit for a Southend-based M&A/PE interest and requires relocation. AllAboutLaw shows 2027 deadline 11 Feb 2027; firm page showed 'closed' when checked — confirm it is live.",
+    "process": [
+     "Online application (basic details)",
+     "Online assessment",
+     "Pre-recorded video interview",
+     "In-person assessment centre with strengths-based interview",
+     "Offer by phone"
+    ],
+    "tests": "Critical reasoning test plus Clyde & Co strengths-based assessment (written and ranking questions)",
+    "requirements": "AAB at A-level (achieved or predicted); seven GCSEs at grade 6/B+ incl. Maths and English. Not eligible if you will have completed first year of a degree.",
+    "salary": "Starting £25,000 with annual increases (firm page; may differ for Manchester).",
+    "questions": [
+     "Video interview: mix of situational and motivational questions (why the role, why Clyde & Co)"
+    ],
+    "why_firm": [
+     "Global firm focused on insurance, transport, energy, infrastructure and trade/commodities",
+     "Apprenticeship is in the Manchester Casualty (insurance defence/litigation) team — contentious, not corporate",
+     "Six-year route to LLB (University of Law) plus SQE1, SQE2 and SQE Plus",
+     "Values emphasise curiosity, teamwork and inclusivity"
+    ],
+    "recent": [
+     {
+      "text": "Advised Esyasoft on acquiring UK energy-data business Correla (Sept 2026)",
+      "url": "https://www.clydeco.com/en/news/2026/09/advising-esyasoft-on-its-strategic-acquisition"
+     },
+     {
+      "text": "Advised shareholders on ~€225m sale of AEG Power Solutions to Hammond Power Solutions (Feb 2026)",
+      "url": "https://www.clydeco.com/en/news/2026/02/clyde-co-advises-shareholders-of-aeg-power-solutio"
+     }
+    ],
+    "events": [
+     {
+      "name": "School Leaver Apprenticeships Insight Day (virtual) — apply by",
+      "date": "2027-01-20",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2609041139/insight-events-insight-days-2026-school-leaver-apprenticeships-insight-day-virtual"
+     }
+    ],
+    "tips": "Prepare for a strengths-based process: show motivations and genuine interest in insurance/casualty work rather than generic City law.",
+    "links": [
+     {
+      "label": "AllAboutLaw 2027 listing (Manchester)",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611271336/law-apprenticeships-solicitor-apprenticeship-2027"
+     },
+     {
+      "label": "Clyde & Co UK early careers FAQs",
+      "url": "https://careers.clydeco.com/en/early-careers/united-kingdom/faqs/"
+     },
+     {
+      "label": "School Leaver Apprenticeships Insight Day (virtual)",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2609041139/insight-events-insight-days-2026-school-leaver-apprenticeships-insight-day-virtual"
+     }
+    ]
+   }
+  },
+  {
+   "id": "payne-hicks-beach",
+   "name": "Payne Hicks Beach",
+   "pepGbp": 700000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Only a non-solicitor Tax and Trust Apprentice role (closed 2023) found",
+   "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/1000133120",
+   "prep": null
+  },
+  {
+   "id": "bird-bird",
+   "name": "Bird & Bird",
+   "pepGbp": 699000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London (assumed)",
+   "cities": [
+    "London"
+   ],
+   "places": "4",
+   "salaryText": "£28,000",
+   "salaryYear1Gbp": 28000,
+   "opens": "2026-11-02",
+   "deadline": "2027-01-29",
+   "trainingProvider": null,
+   "notes": "Programme since 2023; office not verified on firm site",
+   "applyUrl": "https://twobirds.com/en/careers/united-kingdom/early-careers/solicitor-apprenticeship-programme",
+   "prep": {
+    "status_note": "Open now with rolling review; closes midday 29 Jan 2027. Solicitor apprentice open day (28 Oct 2026) has passed.",
+    "process": [],
+    "tests": "",
+    "requirements": "AAB at A-level (or on track); 5 GCSEs at 4+ incl. English and Maths; at least 18 by start; right to work in UK; Year 13 or already left school, no degree. Contextual recruitment used.",
+    "salary": "Not disclosed (listed as competitive + benefits)",
+    "questions": [],
+    "why_firm": [
+     "Tech-, IP- and sector-focused international firm; London corporate team active on tech and PE-backed M&A",
+     "Yearly rotations during the LLB years; small cohort (up to 4) in London",
+     "University of Law LLB and SQE, one study day a week; aims to retain most apprentices as NQs",
+     "Established scheme now several cohorts in"
+    ],
+    "recent": [
+     {
+      "text": "Feb 2026: advised WSC Sports on its acquisition of Partnerbrite",
+      "url": "https://cm.twobirds.com/en/news-and-deals/2026/global/bird-and-bird-advises-wsc-sports-on-its-acquisition-of-partnerbrite"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (Bird & Bird attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/?p=200119"
+     }
+    ],
+    "tips": "Rolling recruitment, so apply early. Reflect on your strengths and how legal and non-legal experiences transfer to a law career.",
+    "links": [
+     {
+      "label": "Firm solicitor apprenticeship page",
+      "url": "https://twobirds.com/en/careers/united-kingdom/early-careers/solicitor-apprenticeship-programme"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=200119"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611161542/law-apprenticeships-solicitor-apprenticeship-2027"
+     },
+     {
+      "label": "Gradcracker 2027 listing",
+      "url": "https://www.gradcracker.com/hub/890/bird-and-bird/degree-apprenticeship/87442/solicitor-apprenticeship-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "charles-russell-speechlys",
+   "name": "Charles Russell Speechlys",
+   "pepGbp": 695000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London, Guildford",
+   "cities": [
+    "London",
+    "Guildford"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not stated",
+   "salaryYear1Gbp": null,
+   "opens": "2026-10",
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "Closing date not found; previous cycle closed 15 Jan 2026",
+   "applyUrl": "https://www.charlesrussellspeechlys.com/en/careers/early-talent/apprenticeships/",
+   "prep": {
+    "status_note": "Applications opened Oct 2026. 2027 closing date not confirmed in sources; last cycle and the firm's 2027 TC/placement cycle both close 15 January at MIDDAY — treat 15 Jan 2027 12:00 as likely and verify.",
+    "process": [
+     "Online application via Rare Candid portal",
+     "Further stages per 'Our Application Process' page",
+     "Assessment centre"
+    ],
+    "tests": "",
+    "requirements": "Ideally BBB at A-level (or equivalent) and 8 GCSEs at 9-4 incl. English and Maths; lower grades not automatic rejection (mitigating circumstances considered). No visa sponsorship. London or Guildford.",
+    "salary": "Not published.",
+    "questions": [],
+    "why_firm": [
+     "Private capital focus at the intersection of personal, family and business — corporate team advises entrepreneurs, PE-backed and founder-led businesses",
+     "Rotations across transactional, contentious and advisory groups; in-house Business School training for apprentices",
+     "Growing internationally (opened New York in 2026); hired a PE partner from Mishcon (Jul 2026)",
+     "All study and assessment fees paid; non-rolling review"
+    ],
+    "recent": [
+     {
+      "text": "Advised Hearthstone Investments on its acquisition by Sentinel Real Estate (Oct 2026)",
+      "url": "https://www.charlesrussellspeechlys.com/en/news-and-events/news/2026/10/charles-russell-speechlys-advises-longstanding-client-hearthstone-investments-on-its-acquisition-by-sentinel-real-estate/"
+     },
+     {
+      "text": "Opened New York office with six-partner hire from Withers (Jul 2026)",
+      "url": "https://www.globallegalpost.com/law-firms/withers-442760666/news"
+     }
+    ],
+    "events": [],
+    "tips": "Firm publishes guidance on ethical AI use in applications — keep answers in your own voice. Apply well before the deadline; reviews are not rolling.",
+    "links": [
+     {
+      "label": "Apprenticeship structure",
+      "url": "https://www.charlesrussellspeechlys.com/en/careers/early-talent/apprenticeships/apprenticeship-structure/"
+     },
+     {
+      "label": "Apprenticeship FAQs",
+      "url": "https://www.charlesrussellspeechlys.com/en/careers/early-talent/apprenticeships/faqs/"
+     },
+     {
+      "label": "Legal 500 apprentice interview",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/charles-russell-speechlys/"
+     },
+     {
+      "label": "How to apply (Rare Candid portal)",
+      "url": "https://www.charlesrussellspeechlys.com/en/careers/early-talent/uk-graduate-opportunities/apply/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dentons",
+   "name": "Dentons",
+   "pepGbp": 670000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London, Milton Keynes",
+   "cities": [
+    "London",
+    "Milton Keynes"
+   ],
+   "places": "5",
+   "salaryText": "£31,000",
+   "salaryYear1Gbp": 31000,
+   "opens": "2026-10-29",
+   "deadline": "2026-12-18",
+   "trainingProvider": null,
+   "notes": "Both offices close 18 Dec 2026",
+   "applyUrl": "https://www.allaboutlaw.co.uk/law-jobs/job/2611121625/law-apprenticeships-2027-london-solicitor-apprenticeship",
+   "prep": {
+    "status_note": "URGENT: London closes 18 Dec 2026 (listing says 11:59pm in header but noon in policy text; aim for noon). Milton Keynes closes 19 Dec 2026.",
+    "process": [
+     "Online application (no documents)",
+     "Insight day at London office (not assessed)",
+     "Assessment centre (Feb 2027)"
+    ],
+    "tests": "",
+    "requirements": "ABB (128 UCAS) by summer 2027; seven GCSEs at 6/B+ incl. Maths and English; Year 13 or school leaver with no degree; unrestricted UK right to work for 6 years. One application, one location per year.",
+    "salary": "2027 not disclosed; 2026 London intake was £28,500 + £1,500 starting bonus",
+    "questions": [],
+    "why_firm": [
+     "World's largest law firm by headcount (12,500+ people, 80+ countries); UK practices incl. corporate, banking & finance, private equity investments",
+     "One of the first firms to launch the route (2017): 37 apprentices over nine cohorts, four cohorts already qualified",
+     "BPP University study day (usually Mondays); personal tutor, supervisor in every practice area",
+     "Culture pitched as valuing authenticity; responsibility grows steadily"
+    ],
+    "recent": [
+     {
+      "text": "Apr 2026: London team advised SEEN Group on investment from UK private equity house Rockpool",
+      "url": "https://pubt.io/view/8DEE051806F3B1663E1359FD3CBC766617F8B6AC"
+     }
+    ],
+    "events": [],
+    "tips": "Applications reviewed holistically; expect admin early on with responsibility increasing. Submit early as the deadline is very close.",
+    "links": [
+     {
+      "label": "AllAboutLaw London 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611121625/law-apprenticeships-2027-london-solicitor-apprenticeship"
+     },
+     {
+      "label": "Bright Network London 2027 listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/dentons/london-solicitor-apprenticeship-2027"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/dentons/"
+     },
+     {
+      "label": "Milton Keynes 2027 listing (AllAboutLaw)",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611261259/law-apprenticeships-2027-milton-keynes-solicitor-apprenticeship"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rpc",
+   "name": "RPC",
+   "pepGbp": 650000,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "London (2027); Bristol in alternate years",
+   "cities": [
+    "London",
+    "Bristol"
+   ],
+   "places": "Not stated",
+   "salaryText": "£25,000 London at launch (+£2,000 welcome bonus)",
+   "salaryYear1Gbp": 25000,
+   "opens": "2026-09-01",
+   "deadline": "2026-11-09",
+   "trainingProvider": "University of Law",
+   "notes": "London deadline brought forward to 9 Nov 2026 due to demand; Higherin's 25 Jan date is out of date",
+   "applyUrl": "https://www.brightnetwork.co.uk/graduate-jobs/rpc/solicitor-apprenticeship-2027",
+   "prep": null
+  },
+  {
+   "id": "tlt",
+   "name": "TLT",
+   "pepGbp": 635000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Birmingham, Bristol, London, Manchester",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Bristol"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not stated",
+   "salaryYear1Gbp": null,
+   "opens": "2026-10-13",
+   "deadline": "2027-02-21",
+   "trainingProvider": null,
+   "notes": "Live gov.uk vacancy; earlier cycles began with a 2-year Level 3 paralegal stage",
+   "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066260",
+   "prep": {
+    "status_note": "Open, closes 21 Feb 2027; locations Birmingham, Bristol, London, Manchester/Salford. An earlier gov.uk listing shows closed on 27 Nov 2026, apparently replaced by the 27 Nov repost, so confirm the live link on TLT's site.",
+    "process": [
+     "Online application via firm site (linked from gov.uk)"
+    ],
+    "tests": "",
+    "requirements": "128 UCAS points (ABB at A-level). No GCSE minimum listed. Start 13 Sept 2027, 10 places.",
+    "salary": "Competitive; figures not published in 2027 listing",
+    "questions": [],
+    "why_firm": [
+     "Yrs 1-4: four 12-month rotations as junior paralegal to senior paralegal; yrs 5-6: four 6-month trainee seats",
+     "Mid-market corporate deal flow, often PE-backed (e.g. sell-side on PE platform acquisitions)",
+     "BPP LLB; clients across energy, digital, financial services, real estate, retail",
+     "Values commercial agility, curiosity and collaboration; fast-growing (revenue over £200m)"
+    ],
+    "recent": [
+     {
+      "text": "Advised PDC Group shareholders on sale to Canford Law, backed by Queen's Park Equity",
+      "url": "https://www.tlt.com/insights-and-events/news/tlt-advises-shareholders-of-pdc-group-on-sale-to-legal-services-platform"
+     },
+     {
+      "text": "July 2026: TLT revenue topped £200m",
+      "url": "https://www.legalbusiness.co.uk/law-firms/fieldfisher-closes-in-on-400m-after-european-expansion-drive/"
+     }
+    ],
+    "events": [
+     {
+      "name": "Virtual Solicitor Apprenticeship Open Evening (17:30-19:00; register by 1 Feb)",
+      "date": "2027-02-08",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611251507/law-jobs-from-sixth-form-to-solicitor-the-tlt-apprenticeship-journey-virtual-open-evening-2026"
+     }
+    ],
+    "tips": "Show commercial awareness and resilience; the listing stresses commercially agile, curious candidates.",
+    "links": [
+     {
+      "label": "AllAboutLaw: TLT Legal Solicitor Apprenticeship 2027",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611201125/law-apprenticeships-tlt-legal-solicitor-apprenticeship-2027"
+     },
+     {
+      "label": "TLT careers (trainees and apprentices)",
+      "url": "https://www.tlt.com/careers/trainees/"
+     },
+     {
+      "label": "Virtual apprenticeship open evening",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611251507/law-jobs-from-sixth-form-to-solicitor-the-tlt-apprenticeship-journey-virtual-open-evening-2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "burges-salmon",
+   "name": "Burges Salmon",
+   "pepGbp": 616000,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "Bristol",
+   "cities": [
+    "Bristol"
+   ],
+   "places": "4",
+   "salaryText": "£25,000",
+   "salaryYear1Gbp": 25000,
+   "opens": null,
+   "deadline": "2026-11-09",
+   "trainingProvider": "BPP University",
+   "notes": "Closed 9 Nov 2026; law graduates not accepted",
+   "applyUrl": "https://www.burges-salmon.com/jobs/legal-apprenticeship-2027/",
+   "prep": null
+  },
+  {
+   "id": "farrer-co",
+   "name": "Farrer & Co",
+   "pepGbp": 600000,
+   "scheme": "Yes",
+   "status2027": "Unknown",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "About 2",
+   "salaryText": "£29,000",
+   "salaryYear1Gbp": 29000,
+   "opens": "2026-11-01",
+   "deadline": "2027-01-08",
+   "trainingProvider": "University of Law",
+   "notes": "2027 dates not found; 2025 deadline was 19 Feb",
+   "applyUrl": "https://www.farrer.co.uk/join-us/train-with-us/solicitor-apprenticeships/",
+   "prep": {
+    "status_note": "Open now; closes 8 Jan 2027 (Legal Cheek) — earliest January deadline in this group after Bristows. Previous cycles closed mid-Feb, so confirm on firm site.",
+    "process": [
+     "Online application",
+     "Virtual first interview",
+     "In-person assessment day",
+     "Conditional offer"
+    ],
+    "tests": "",
+    "requirements": "Strong A-levels (firm page previously stated AAB minimum); five GCSEs at grade 6 incl. English and Maths; grades viewed contextually. No degree. London (Lincoln's Inn Fields), 2 places a year.",
+    "salary": "Y1 £29,000; Y2 £30,000; Y3 £32,000; Y4 £34,000; Y5 £50,000; Y6 £52,000; plus £1,500 starting-work bonus.",
+    "questions": [],
+    "why_firm": [
+     "Historic 325-year-old independent firm (advises the Royal Family) with a growing corporate/PE and financial services practice",
+     "Distinct structure: years 1-2 business services rotations (HR, IT, finance, marketing, risk), years 3-4 paralegal rotations, years 5-6 six four-month trainee seats",
+     "University of Law LLB plus SQE fully funded",
+     "Apprentices describe a welcoming, supportive environment"
+    ],
+    "recent": [
+     {
+      "text": "Advised shareholders of fund manager AVI on its sale to Pinnacle Investment Management (Oct 2026)",
+      "url": "https://www.farrer.co.uk/news-and-insights/farrer--co-advises-shareholders-of-avi-on-sale-to-pinnacle-investment-management2/"
+     },
+     {
+      "text": "Advised Inspera, a private-capital-backed platform, on an EdTech acquisition (Jun 2026)",
+      "url": "https://www.farrer.co.uk/news-and-insights/farrer--co-advises-inspera-on-edtech-acquisition/"
+     }
+    ],
+    "events": [],
+    "tips": "Apprentices value the business services years for understanding how the firm runs; be ready for a demanding commute (hybrid working helps).",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/farrer-co"
+     },
+     {
+      "label": "Legal 500 apprentice profile",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/farrer-co/"
+     },
+     {
+      "label": "Work experience / open days",
+      "url": "https://www.farrer.co.uk/join-us/train-with-us/work-experience"
+     }
+    ]
+   }
+  },
+  {
+   "id": "watson-farley-williams",
+   "name": "Watson Farley & Williams",
+   "pepGbp": 570000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "3",
+   "salaryText": "£27,000",
+   "salaryYear1Gbp": 27000,
+   "opens": "2026-10-05",
+   "deadline": "2027-02-28",
+   "trainingProvider": null,
+   "notes": null,
+   "applyUrl": "https://www.brightnetwork.co.uk/graduate-jobs/watson-farley-williams/solicitor-apprenticeship-2027",
+   "prep": {
+    "status_note": "Open now for Sept 2027; closes 28 Feb 2027. Detailed stage list not published — check 'What We Look For' page. Training provider not confirmed for 2027 (older listing named BPP).",
+    "process": [
+     "Online application via WFW early careers site"
+    ],
+    "tests": "",
+    "requirements": "ABB at A-level (or equivalent); seven GCSEs at grade 5+ incl. Maths, plus grade 6+ in English Language. No degree. London only, 3 places a year.",
+    "salary": "Year 1 £27,000 (+£500 sign-on bonus); Y2 £31,000; Y5 £51,000; Y6 £56,000 (Legal Cheek). Earlier listings showed £26,000.",
+    "questions": [],
+    "why_firm": [
+     "Sector-focused international firm: shipping/maritime, energy (incl. offshore wind), transport and aviation finance; corporate and M&A work tied to these sectors",
+     "Optional four-month international secondment (e.g. Athens, Bangkok, Dubai, Frankfurt, Paris, Singapore) in final two years — rare for apprentices",
+     "Structure: year 1 two six-month non-legal rotations, then annual legal rotations (incl. corporate, real estate), then six four-month trainee seats",
+     "Small intake (3 a year), programme launched 2025, so high visibility and responsibility"
+    ],
+    "recent": [
+     {
+      "text": "Advised NYK on completing its 50% stake acquisition in LNG bunkering firm Avenir LNG (Sept 2026)",
+      "url": "https://www.wfw.com/press/wfw-advises-nyk-on-completion-of-avenir-lng-acquisition/"
+     },
+     {
+      "text": "Advised Montanari family on leveraged management buy-out of Montanari Group funded by US$160m bond (Nov 2026)",
+      "url": "https://www.wfw.com/press/wfw-advises-montanari-group-on-lmbo-and-related-us160m-bond-issue/"
+     }
+    ],
+    "events": [],
+    "tips": "Apprentices advise linking the firm's sector expertise to your own experiences, following the wider commercial world (it is a business), and using part-time work/volunteering to evidence teamwork and attention to detail.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/watson-farley-williams/"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing (deadline)",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611251441/law-apprenticeships-2027-solicitor-apprenticeship"
+     },
+     {
+      "label": "Chambers Student firm profile",
+      "url": "https://chambers.com/student/law-firm/watson-farley-williams"
+     },
+     {
+      "label": "Previous gov.uk vacancy (2026 intake, closed)",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000001009"
+     }
+    ]
+   }
+  },
+  {
+   "id": "forsters",
+   "name": "Forsters",
+   "pepGbp": 550000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "Up to 4 (every other year)",
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": "2026-09-03",
+   "deadline": "2027-02-01",
+   "trainingProvider": null,
+   "notes": "Minimum ABB; assessment days March 2027",
+   "applyUrl": "https://www.forsters.co.uk/early-careers/solicitor-apprenticeship",
+   "prep": {
+    "status_note": "Open now; closes 1 Feb 2027; assessment days March 2027. Biennial intake.",
+    "process": [
+     "Online application via AllHires",
+     "Self-recorded video interview",
+     "In-person assessment day (March 2027)",
+     "Final office visit",
+     "Offer"
+    ],
+    "tests": "",
+    "requirements": "ABB at A-level; five GCSEs at grade 4+ (Legal Cheek, earlier cycle). London (Baker Street). Up to four apprentices every other year.",
+    "salary": "Not published for 2027; first cohort (2024) started on £25,000, rising to £44,500 (Y5) and £47,500 (Y6) per Legal Cheek.",
+    "questions": [],
+    "why_firm": [
+     "Leading private client and commercial real estate firm; corporate and banking teams support property and wealth clients (less M&A/PE-heavy)",
+     "Rotations: years 1-2 one department then six months in Risk & Compliance; years 3-4 annual rotations; years 5-6 six seats with trainees",
+     "BPP part-time law degree; strong social mobility focus and podcast on the apprentice experience",
+     "Recruits only every other year, so the 2027 cohort is the next chance until 2029"
+    ],
+    "recent": [
+     {
+      "text": "Acted for successful leaseholder in Centre Point House Court of Appeal ruling (Nov 2026)",
+      "url": "https://www.forsters.co.uk/news-and-views"
+     }
+    ],
+    "events": [],
+    "tips": "Firm podcast (Early Careers Insights) explains how applications are assessed; show genuine interest in Forsters' work, not just law in general.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/forsters/"
+     },
+     {
+      "label": "Legal 500 apprentice day-in-the-life",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/forsters"
+     },
+     {
+      "label": "Open days and events",
+      "url": "https://www.forsters.co.uk/early-careers/open-days-and-events"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611041034/law-apprenticeships-solicitor-apprenticeship-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "penningtons-manches-cooper",
+   "name": "Penningtons Manches Cooper",
+   "pepGbp": 550000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contract, vacation schemes and business-services apprenticeships only",
+   "applyUrl": "https://www.penningtonslaw.com/careers/early-careers/training-contract/",
+   "prep": null
+  },
+  {
+   "id": "ashfords",
+   "name": "Ashfords",
+   "pepGbp": 507000,
+   "scheme": "Other",
+   "status2027": "Opening soon",
+   "officesText": "Exeter, Bristol (paralegal apprenticeship)",
+   "cities": [
+    "Bristol",
+    "Exeter"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": "Spring 2027 (typical)",
+   "deadline": null,
+   "trainingProvider": "BPP (paralegal)",
+   "notes": "Solicitor apprenticeship appears internal only; external entry via 2-year paralegal apprenticeship",
+   "applyUrl": "https://www.ashfords.co.uk/careers/legal-apprenticeships",
+   "prep": {
+    "status_note": "Paralegal-first route; no direct school-leaver solicitor apprenticeship. 2027 dates, salary and offices not published; check the careers vacancies page.",
+    "process": [],
+    "tests": "",
+    "requirements": "2021 launch: at least three A-levels at A*-C or equivalent. Current requirements not published.",
+    "salary": "",
+    "questions": [],
+    "why_firm": [
+     "Staged route: two-year paralegal apprenticeship, then optional solicitor apprenticeship joining at year three (BPP adds advanced content so no time is lost)",
+     "Active corporate team on owner-managed and growth-equity exits",
+     "Offices across the South West and London; full-service national firm"
+    ],
+    "recent": [
+     {
+      "text": "Feb 2026: advised Bluewater Bio on sale to Verdane-backed Aquavest",
+      "url": "https://www.ashfords.co.uk/insights/client-stories/advising-market-leading-water-treatment-technology-company-on-sale-to-accelerate-international-growth"
+     },
+     {
+      "text": "Jul 2026: advised Gardian Marine on sale to specialty MGA Optio",
+      "url": "https://www.ashfords.co.uk/insights/client-stories/advising-london-based-marine-insurance-provider-on-sale-to-accelerate-growth-and-enhance-capabilities"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "Ashfords apprenticeships overview",
+      "url": "https://www.ashfords.co.uk/careers/apprenticeships"
+     },
+     {
+      "label": "Ashfords apprentice stories (NAW 2026)",
+      "url": "https://www.ashfords.co.uk/insights/blog/celebrating-national-apprenticeship-week-real-stories-from-ashfords-apprentices"
+     },
+     {
+      "label": "Legal Cheek: Ashfords launches solicitor apprenticeship (2021)",
+      "url": "https://www.legalcheek.com/2021/08/national-law-firm-embraces-solicitor-apprenticeships"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bristows",
+   "name": "Bristows",
+   "pepGbp": 500000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "2",
+   "salaryText": "£25,000 (+£2,000 relocation)",
+   "salaryYear1Gbp": 25000,
+   "opens": "2026-09-03",
+   "deadline": "2026-12-06",
+   "trainingProvider": null,
+   "notes": "Closes Sunday 6 Dec 2026",
+   "applyUrl": "https://www.bristows.com/careers/solicitorapprenticeships",
+   "prep": {
+    "status_note": "URGENT: closes 6 Dec 2026 (2 days from 4 Dec). Biennial intake, so next chance after this is 2029.",
+    "process": [
+     "Application form (education, experience, firm-specific questions)",
+     "Virtual interview (two pre-recorded questions)",
+     "Assessment day: written exercise, group tasks, committee interview, short presentation on a topic of your choice"
+    ],
+    "tests": "Written exercise on assessment day (analysis and attention to detail); no online psychometric test mentioned",
+    "requirements": "ABB at A-level; five GCSEs at grade 4+ incl. English and Maths. London only; two apprentices every two years.",
+    "salary": "Y1 £25,000; Y5 £49,000; Y6 £52,000; plus £500 starting payment and £2,000 relocation payment if moving to London.",
+    "questions": [
+     "Firm-specific questions on why Bristows and the apprenticeship (limits not published)"
+    ],
+    "why_firm": [
+     "Tech and life sciences specialist; Tier 1 Legal 500 for M&A smaller deals (£10m-£100m), plus top IP/patent practice",
+     "Up to 10 seat rotations over six years, incl. business support secondment in year 2; BPP LLB",
+     "Client secondments common (e.g. Google, AstraZeneca)",
+     "Apprentices praise approachable, supportive culture"
+    ],
+    "recent": [
+     {
+      "text": "Hired leading AI partner Tom Sharpe to expand AI advisory offering (Jul 2026)",
+      "url": "https://chambers.com/articles/bristows-enhances-its-ai-offering-with-hire-of-leading-ai-partner-tom-sharpe"
+     }
+    ],
+    "events": [],
+    "tips": "Apprentices say an interest in science/tech alongside law goes a long way — be confident and show personality; pick a presentation topic you genuinely know.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://legalcheek.com/solicitor-apprenticeship/bristows"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611241413/law-apprenticeships-solicitor-apprentice-2027"
+     },
+     {
+      "label": "Legal 500 apprentice interview",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/bristows/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mills-reeve",
+   "name": "Mills & Reeve",
+   "pepGbp": 500000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Birmingham, Manchester, Norwich",
+   "cities": [
+    "Manchester",
+    "Birmingham",
+    "Norwich"
+   ],
+   "places": "Not stated",
+   "salaryText": "Not disclosed ('competitive')",
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": "2027-02",
+   "trainingProvider": "BPP University",
+   "notes": "Exact deadline day not stated; assessment centres 15-19 March 2027",
+   "applyUrl": "https://www.mills-reeve.com/careers/emerging-talent-be-part-of-it/solicitor-degree-apprenticeships/",
+   "prep": {
+    "status_note": "2027 intake confirmed. LawCareers.Net says applications opened October 2026; FAQ says the window closes in February 2027 (exact day not published). Check the firm page for the precise deadline.",
+    "process": [
+     "Online application (longer answers on motivation, interests, experiences)",
+     "Short live Teams interview",
+     "Half-day assessment centre at chosen office (interview + group exercise)"
+    ],
+    "tests": "",
+    "requirements": "No A-level/GCSE minimums published in the 2027 FAQs. Not open to anyone who already has an undergraduate degree. No legal work experience needed.",
+    "salary": "Competitive salary from day one, rising with progression; no figure published. Full tuition paid.",
+    "questions": [
+     "Longer-answer questions on your motivations, interests and experiences (exact wording and word limits not published)"
+    ],
+    "why_firm": [
+     "Six-year programme: four days working, one day studying for an LLB with BPP University, then SQE",
+     "2027 places in Birmingham, Manchester and Norwich; you stay in one office throughout",
+     "Active mid-market corporate team: regional teams reported £800m+ (Central & East) and £500m+ (Midlands) of deals in 2025, with much PE-backed work in Manchester",
+     "Known for work/life balance and strong training; ranked highly for trainee development"
+    ],
+    "recent": [
+     {
+      "text": "Jun 2026: corporate team advised Chestnut Nursery Schools shareholders on sale to Swedish group AcadeMedia (its first UK nursery deal)",
+      "url": "https://www.mills-reeve.com/news/corporate-team-advises-on-sale-of-chestnut-nursery-schools-to-academedia/"
+     },
+     {
+      "text": "Feb 2026: advised on a landmark multi-university merger group and Orchard Street's £200m Impact Fund",
+      "url": "https://www.businessweekly.co.uk/posts/mills-reeve-advises-on-landmark-university-merger-and-ps200-million-impact-fund"
+     }
+    ],
+    "events": [
+     {
+      "name": "Assessment centres (if shortlisted)",
+      "date": "15-19 March 2027",
+      "url": "https://www.mills-reeve.com/media/1c2c4pzh/faqs-for-the-solicitor-degree-apprenticeship-2027.pdf"
+     }
+    ],
+    "tips": "Process is designed to look beyond grades, so give real examples of interests and experiences. Choose your office carefully, as you are based there for the full six years.",
+    "links": [
+     {
+      "label": "Mills & Reeve solicitor apprenticeship FAQs 2027 (PDF)",
+      "url": "https://www.mills-reeve.com/media/1c2c4pzh/faqs-for-the-solicitor-degree-apprenticeship-2027.pdf"
+     },
+     {
+      "label": "Mills & Reeve events and law fairs",
+      "url": "https://www.mills-reeve.com/careers/emerging-talent-be-part-of-it/events-and-law-fairs/"
+     },
+     {
+      "label": "LawCareers.Net Mills & Reeve profile",
+      "url": "https://www.lawcareers.net/Solicitors/Mills-Reeve-LLP"
+     },
+     {
+      "label": "Legal Cheek Mills & Reeve profile",
+      "url": "https://www.legalcheek.com/firm/mills-reeve/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wedlake-bell",
+   "name": "Wedlake Bell",
+   "pepGbp": 500000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "1-2",
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": "2026-11-01",
+   "deadline": "2027-02-15",
+   "trainingProvider": "University of Law",
+   "notes": "City Century member",
+   "applyUrl": "https://careers.wedlakebell.com/pages/solicitor-apprenticeship-programme",
+   "prep": {
+    "status_note": "Open now; closes 15 Feb 2027 23:59. Good corporate exposure for its size.",
+    "process": [
+     "Application form (motivation and skills questions)",
+     "Telephone interview with HR",
+     "In-person interview day (April): lawyer + HR interview, written exercise, group exercise"
+    ],
+    "tests": "",
+    "requirements": "ABB at A-level (predicted or achieved); five GCSEs at grade 4+ incl. Maths and English; must meet apprenticeship funding residency/right-to-work rules. London, 1-2 places.",
+    "salary": "Y1 £31,000; Y2 £32,500; Y3 £34,000 (Legal Cheek); firm says London market rate, reviewed annually.",
+    "questions": [
+     "Motivation and skills-based questions (exact wording/limits not published)"
+    ],
+    "why_firm": [
+     "Mid-size London firm with Legal 500-ranked M&A (smaller deals) team; clients praise corporate service quality; also strong private client and real estate",
+     "Eight seats: four 12-month placements (a first-year apprentice has done Corporate in year 2), then four six-month trainee seats",
+     "Part of City Century solicitor apprenticeship initiative; University of Law LLB and SQE funded",
+     "Small cohort (first apprentices joined 2024) with close support"
+    ],
+    "recent": [
+     {
+      "text": "Advised IntelliAM AI on £6.4m fundraise and AIM IPO via new Express Market route (Nov 2026)",
+      "url": "https://wedlakebell.com/insights/news/"
+     },
+     {
+      "text": "Advised Katalyst Diagnostics shareholders on sale to Cruinn Diagnostics (Oct 2026)",
+      "url": "https://wedlakebell.com/insights/news/?person=tom-boersma"
+     }
+    ],
+    "events": [],
+    "tips": "Apprentices say count all experience (part-time jobs, volunteering) and research the firm specifically; firm looks for enthusiasm, time management and communication.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/wedlake-bell/"
+     },
+     {
+      "label": "Legal 500 apprentice day-in-the-life",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/wedlake-bell"
+     },
+     {
+      "label": "AllAboutLaw 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611041233/law-apprenticeships-solicitor-apprentice-programme-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wiggin",
+   "name": "Wiggin",
+   "pepGbp": 500000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Signed Legal Apprenticeships Pledge but no solicitor apprenticeship found",
+   "applyUrl": "https://www.wiggin.co.uk/press-releases/wiggin-signs-up-to-uk-legal-apprenticeship-pledge/",
+   "prep": null
+  },
+  {
+   "id": "trowers-hamlins",
+   "name": "Trowers & Hamlins",
+   "pepGbp": 431000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London, Birmingham, Exeter, Manchester",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Exeter"
+   ],
+   "places": "2 (London listing)",
+   "salaryText": "£26,000 (Manchester listing)",
+   "salaryYear1Gbp": 26000,
+   "opens": "2026-10-01",
+   "deadline": "2027-02-19",
+   "trainingProvider": "University of Law",
+   "notes": "Launched 2024; firm says expanding programme for 2027",
+   "applyUrl": "https://www.trowers.com/careers/solicitor-apprenticeships",
+   "prep": {
+    "status_note": "Open now; closes 19 Feb 2027 11:59pm. Assessment centres March 2027. Not rolling, so no early-bird advantage, but the assessment must be done before the deadline.",
+    "process": [
+     "Online application (education, work history, long-answer questions)",
+     "Online strengths-based assessment (untimed, allow ~2 hours)",
+     "Review after deadline (not rolling)",
+     "Written exercise (remote, week before)",
+     "Assessment centre: strengths-based interview + group exercise"
+    ],
+    "tests": "Online strengths-based assessment (practice tests offered; feedback report provided)",
+    "requirements": "ABB (128 UCAS) from top three A-levels, achieved or predicted by summer 2027; at least 6 GCSEs incl. English and Maths at 6/B. Mitigating circumstances considered. Not open to graduates or current undergraduates.",
+    "salary": "London £28,500; Birmingham/Exeter/Manchester £26,000 starting; reviewed annually. 5 weeks' leave, private medical, season ticket loan.",
+    "questions": [
+     "Several long-answer questions (wording not published)"
+    ],
+    "why_firm": [
+     "Offices in London, Birmingham, Exeter, Manchester; programme expanding in 2026/27",
+     "Years 1-4 law degree with yearly department rotations; final 18 months SQE with six-month seats; University of Law delivers training",
+     "Best known for real estate and social housing, plus banking, corporate and international work (Middle East/Asia)",
+     "Values: collaboration, celebrating success, innovation, being human"
+    ],
+    "recent": [
+     {
+      "text": "Sep 2026: advised Housing Plus Group on a £961m funding package",
+      "url": "https://www.trowers.com/feeds/news"
+     },
+     {
+      "text": "Aug 2026: advised on £108m sale of Residential Secure Income's senior living portfolio",
+      "url": "https://www.trowers.com/feeds/news"
+     }
+    ],
+    "events": [
+     {
+      "name": "Online Application Masterclass (via Uptree)",
+      "date": "2027-01-27",
+      "url": "https://www.trowers.com/careers/solicitor-apprenticeships"
+     }
+    ],
+    "tips": "Do the practice tests before the strengths assessment and don't leave it to the last day. Prepare for the four core values and skills like resilience and a growth mindset.",
+    "links": [
+     {
+      "label": "Trowers apprenticeship process and salary page",
+      "url": "https://www.trowers.com/careers/Apprenticeships"
+     },
+     {
+      "label": "gov.uk Find an Apprenticeship listing (London)",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000055814"
+     },
+     {
+      "label": "AllAboutLaw Solicitor Apprenticeship 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611251250/law-apprenticeships-solicitor-apprenticeship-2027"
+     },
+     {
+      "label": "Trowers apprentice brochure 2026 (PDF)",
+      "url": "https://www.trowers.com/-/media/pdfs/2026/th_apprentice-brochure-2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "birketts",
+   "name": "Birketts",
+   "pepGbp": 425000,
+   "scheme": "Unconfirmed",
+   "status2027": "Unknown",
+   "officesText": "Ipswich, Norwich (undated ads)",
+   "cities": [
+    "Norwich",
+    "Ipswich"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Undated aggregator ads; early careers page mentions apprenticeships generically; contact firm",
+   "applyUrl": "https://www.birketts.co.uk/early-careers/",
+   "prep": {
+    "status_note": "No 2027 school-leaver solicitor apprenticeship found. Early careers page mentions apprenticeships 'straight from school' but gives no route, dates or requirements. Email the early careers team to check. Chelmsford office is the most practical for him.",
+    "process": [],
+    "tests": "",
+    "requirements": "",
+    "salary": "",
+    "questions": [],
+    "why_firm": [
+     "UK Top 50 full-service firm; offices incl. Chelmsford (closest to Southend), Cambridge, Ipswich, Norwich, London",
+     "Corporate team handles PE-backed and cross-border acquisitions; Chelmsford team leads PE house relationships (Legal 500)",
+     "Runs SMILE social mobility programme and is a Cornerstone Employer"
+    ],
+    "recent": [
+     {
+      "text": "Advised OCS on its acquisition of facilities manager EMCOR UK (date not confirmed in sources)",
+      "url": "https://www.birketts.co.uk/news/birketts-advises-ocs-on-aqusition-of-emcor-uk/"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "LawCareers.Net Birketts profile",
+      "url": "https://www.lawcareers.net/Solicitors/Birketts-LLP"
+     },
+     {
+      "label": "Legal 500 Birketts corporate ranking (Essex)",
+      "url": "https://www.legal500.com/rankings/ranking/c-south-east/corporate-and-commercial/corporate-and-commercial-essex/347-birketts-llp"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gowling-wlg",
+   "name": "Gowling WLG",
+   "pepGbp": 420000,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "London, Birmingham",
+   "cities": [
+    "London",
+    "Birmingham"
+   ],
+   "places": "3",
+   "salaryText": "£33,000 London / £27,500 Birmingham",
+   "salaryYear1Gbp": 33000,
+   "opens": "2027-02-08",
+   "deadline": "2027-03-08",
+   "trainingProvider": null,
+   "notes": "Dates from Legal Cheek, not checked on firm site",
+   "applyUrl": "https://gowlingwlg.com/en/careers/uk/apprenticeships",
+   "prep": {
+    "status_note": "Paralegal-first route (L4 then L7). Window 8 Feb to 8 Mar 2027. London or Birmingham; only about 3 places a year. Salary figures conflict between sources.",
+    "process": [
+     "Application form",
+     "Online task-based assessment",
+     "Video interview",
+     "Immersive assessment centre (summer)"
+    ],
+    "tests": "Online task-based assessment (provider not named)",
+    "requirements": "On track for 96 UCAS points (A-levels or equivalent); five GCSEs at 4+ incl. English and Maths",
+    "salary": "Legal Cheek: £33,000 London / £27,500 Birmingham yr 1; firm page earlier showed £26,500 / £23,000",
+    "questions": [],
+    "why_firm": [
+     "Pioneer of legal apprenticeships since 2015; sector-focused international firm",
+     "Two-year Level 4 paralegal apprenticeship in one seat, then two rotations, then return to base team",
+     "UK practices include corporate, real estate, banking, projects, IP; tech M&A team advised on Clio's US$1bn vLex deal",
+     "Personal, supportive early talent team; access to sector networks and pro bono"
+    ],
+    "recent": [
+     {
+      "text": "2026: corporate team advised Systematic Growth on acquisition of cyber/defence firm 4Secure",
+      "url": "https://gowlingwlg.com/en/insights-resources/client-work/2026/corporate-team-advises-systematic-growth-on-acquisition-of-4secure"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (Gowling attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/gowling-wlg/"
+     }
+    ],
+    "tips": "Expect a big adjustment from school and some weekend study near exams; protect your work-life balance.",
+    "links": [
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/gowling-wlg/"
+     },
+     {
+      "label": "Gowling WLG early talent apprenticeships",
+      "url": "https://gowlingwlg.com/en-gb/careers/uk/early-talent/apprenticeships"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kingsley-napley",
+   "name": "Kingsley Napley",
+   "pepGbp": 413000,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": null,
+   "salaryText": "£23,000 (historic)",
+   "salaryYear1Gbp": 23000,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "Programme exists (3 apprentices) but no plans to recruit this year",
+   "applyUrl": "https://www.kingsleynapley.co.uk/careers/early-careers/solicitor-apprenticeship/",
+   "prep": null
+  },
+  {
+   "id": "weightmans",
+   "name": "Weightmans",
+   "pepGbp": 400000,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "Liverpool, London, Leeds, Newcastle, Manchester, Leicester, Birmingham",
+   "cities": [
+    "London",
+    "Manchester",
+    "Birmingham",
+    "Leeds",
+    "Liverpool",
+    "Newcastle",
+    "Leicester"
+   ],
+   "places": "10",
+   "salaryText": "£24,479 (£26,936 London)",
+   "salaryYear1Gbp": 24479,
+   "opens": null,
+   "deadline": "2026-10-22",
+   "trainingProvider": null,
+   "notes": "Closed 22 Oct 2026; eligibility age 16-21 (under 25 for care leavers/EHCP)",
+   "applyUrl": "https://www.weightmans.com/careers/early-careers/apprenticeships/solicitor-degree-apprenticeship/",
+   "prep": null
+  },
+  {
+   "id": "womble-bond-dickinson",
+   "name": "Womble Bond Dickinson",
+   "pepGbp": 400000,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Programme paused while firm reviews Early Talent strategy; Legal Cheek's 4-place listing is stale",
+   "applyUrl": "https://www.womblebonddickinson.com/uk/careers/apprenticeships",
+   "prep": null
+  },
+  {
+   "id": "stevens-bolton",
+   "name": "Stevens & Bolton",
+   "pepGbp": 380000,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contract only (Guildford)",
+   "applyUrl": "https://www.lawcareers.net/Solicitors/Stevens-Bolton-LLP",
+   "prep": null
+  },
+  {
+   "id": "cripps",
+   "name": "Cripps",
+   "pepGbp": 358000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Tunbridge Wells",
+   "cities": [
+    "Tunbridge Wells"
+   ],
+   "places": "6",
+   "salaryText": "£25,353 (Legal Cheek figures inconsistent)",
+   "salaryYear1Gbp": 25353,
+   "opens": "2026-10-05",
+   "deadline": "2027-01-03",
+   "trainingProvider": null,
+   "notes": null,
+   "applyUrl": "https://www.cripps.co.uk/?p=6663",
+   "prep": {
+    "status_note": "Open now; closes midnight 3 Jan 2027 (AllAboutLaw shows 4 Jan 11:59pm). Assessment centre is in Tunbridge Wells; office choice is Tunbridge Wells, London or Horsham.",
+    "process": [
+     "Online application",
+     "Online assessment incl. video interview or presentation",
+     "BPP online admissions assessment",
+     "Assessment centre in Tunbridge Wells (competency interview, written exercise, team challenges, meet selection committee)"
+    ],
+    "tests": "Recorded video interview/presentation; BPP admissions assessment",
+    "requirements": "5 GCSEs at 4+ incl. English and Maths; 120 UCAS predicted/achieved (or 96-119 plus BPP admissions test). Must have UK right to work; DBS and pre-employment checks.",
+    "salary": "Competitive (figure not published) plus £1,000 joining bonus after first month.",
+    "questions": [
+     "Specific questions not published; firm asks that you write the answers yourself, not with AI"
+    ],
+    "why_firm": [
+     "Running apprenticeships since 2018; first apprentices qualified in 2025",
+     "Four years rotating (year-long seats) across real estate, corporate and private client, then two years in the trainee cohort; BPP delivers LLB",
+     "Busy mid-market corporate team: frequent sales to overseas trade buyers and PE-backed deals",
+     "Offices Tunbridge Wells, London, Horsham; City-quality work outside London"
+    ],
+    "recent": [
+     {
+      "text": "Feb 2026: advised Bells Power Group shareholders on sale to US-based M.C. Dean",
+      "url": "https://www.cripps.co.uk/thinking/cripps-advises-the-shareholders-of-bells-power-group-ltd-on-the-sale-of-the-company-to-us-based-m-c-dean-inc/"
+     },
+     {
+      "text": "Jul 2026: advised Hi-Way Services shareholders on sale to SWARCO",
+      "url": "https://www.cripps.co.uk/thinking/cripps-advises-the-shareholders-of-hi-way-services-ltd-on-their-sale-to-swarco/"
+     }
+    ],
+    "events": [
+     {
+      "name": "Assessment days (if shortlisted)",
+      "date": "17-18 March 2027",
+      "url": "https://www.cripps.co.uk/?p=6663"
+     }
+    ],
+    "tips": "Apprentices praise the approachable people and a City feel in a smaller-town base. Write your own answers; the firm explicitly discourages AI-written applications.",
+    "links": [
+     {
+      "label": "Legal Cheek Cripps solicitor apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/cripps"
+     },
+     {
+      "label": "AllAboutLaw Cripps Solicitor Apprenticeship listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2611051445/law-apprenticeships-solicitor-apprenticeship"
+     },
+     {
+      "label": "Cripps: first solicitor apprentices qualify (2025)",
+      "url": "https://www.cripps.co.uk/thinking/cripps-celebrates-first-solicitor-apprentices-qualifying/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bates-wells",
+   "name": "Bates Wells",
+   "pepGbp": 344000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "2",
+   "salaryText": "£27,352 (2024 figure)",
+   "salaryYear1Gbp": 27352,
+   "opens": "2026-10-01",
+   "deadline": "2026-12-04",
+   "trainingProvider": "University of Law",
+   "notes": "Closes TODAY 4 Dec 2026; LLM in Legal Practice",
+   "applyUrl": "https://bateswells.co.uk/careers/solicitor-apprenticeships/",
+   "prep": {
+    "status_note": "DEADLINE IS TODAY (4 Dec 2026). Apply immediately or treat as missed. Only 2 places.",
+    "process": [
+     "Online application",
+     "Assessments (from Feb 2027)",
+     "Final interviews and offers (Mar 2027)"
+    ],
+    "tests": "",
+    "requirements": "ABB at A-level; five GCSEs at 4+ incl. English and Maths. Only for people without a degree who don't plan to go to university. Mitigating circumstances considered.",
+    "salary": "Legal Cheek: Y1 £28,000, Y2 £30,000, Y3 £32,000, Y4 £35,000, Y5 £44,000, Y6 £46,000. Firm FAQ shows an older scale (Y1 London Living Wage).",
+    "questions": [
+     "Why Bates Wells? (show research)",
+     "Why the apprenticeship route, and why law?",
+     "Interests (need not be law-related)"
+    ],
+    "why_firm": [
+     "First UK law firm to certify as a B Corp (2015); highest-scoring B Corp law firm globally",
+     "Small cohort (2 a year) in London; Y1 business teams, Y2-4 paralegal rotations, Y5-6 trainee seats incl. charity & social enterprise; University of Law",
+     "Corporate team does impact investing and M&A (acted for buyer M.C. Dean on Bells Power deal)",
+     "Assessment centre prep offered with charity Making The Leap"
+    ],
+    "recent": [
+     {
+      "text": "2026: advised M.C. Dean on its acquisition of Bells Power Group (Cripps acted for sellers)",
+      "url": "https://bateswells.co.uk/case-studies/"
+     },
+     {
+      "text": "Sep 2026: published Impact Report 2026 on environmental leadership",
+      "url": "https://bateswells.co.uk/wp-content/uploads/2026/09/Bates-Wells-Impact-Report-2026-FINAL.pdf"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/bates-wells/"
+     }
+    ],
+    "tips": "Answers must show you've researched the firm's purpose-driven, B Corp identity and thought hard about why an apprenticeship suits you.",
+    "links": [
+     {
+      "label": "Legal Cheek Bates Wells solicitor apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/bates-wells/"
+     },
+     {
+      "label": "Bates Wells apprenticeship FAQs",
+      "url": "https://bateswells.co.uk/careers/solicitor-apprenticeships/faqs/"
+     },
+     {
+      "label": "What Bates Wells looks for in applications",
+      "url": "https://bateswells.co.uk/careers/solicitor-apprenticeships/applications-and-assessments/"
+     },
+     {
+      "label": "AllAboutLaw Solicitor Apprenticeship 2027 listing",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610021056/law-apprenticeships-solicitor-apprenticeship-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "shakespeare-martineau",
+   "name": "Shakespeare Martineau",
+   "pepGbp": 320000,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "Birmingham, Nottingham",
+   "cities": [
+    "Birmingham",
+    "Nottingham"
+   ],
+   "places": "5 (first cohort)",
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "First cohort 2025; 2027 applications closed",
+   "applyUrl": "https://www.shma.co.uk/careers/early-careers/",
+   "prep": null
+  },
+  {
+   "id": "foot-anstey",
+   "name": "Foot Anstey",
+   "pepGbp": 264000,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Bristol, Taunton",
+   "cities": [
+    "Bristol",
+    "Taunton"
+   ],
+   "places": "4",
+   "salaryText": "£21,500",
+   "salaryYear1Gbp": 21500,
+   "opens": "2026-10-05",
+   "deadline": "2027-02-15",
+   "trainingProvider": null,
+   "notes": "Branded 'Legal Apprenticeship'",
+   "applyUrl": "https://www.footanstey.com/careers/early-careers/apprenticeships/",
+   "prep": {
+    "status_note": "Open; closes 15 Feb 2027. Older Legal Cheek text describes a five-year scheme with a CILEX option; the firm page now describes a six-year LLB + SQE route. Base is Bristol or Taunton (relocation needed from Essex).",
+    "process": [
+     "Online application (via firm portal)",
+     "Further stages not published"
+    ],
+    "tests": "",
+    "requirements": "Typically BBB at A-level, achieved or predicted; contextual recruitment. Not open to holders of a qualifying law degree.",
+    "salary": "Legal Cheek: Y1 £21,500, Y2 £22,500; later years not published.",
+    "questions": [
+     "Mitigating circumstances section; firm warns against pasting AI-generated answers"
+    ],
+    "why_firm": [
+     "Private equity is one of its core sectors; head of corporate & PE team, advises PE-backed portfolio companies through the investment lifecycle",
+     "Six-year LLB + SQE: Y1-2 in Managed Legal Services, Y3-6 paralegal rotations across practice areas",
+     "Base in Bristol or Taunton; about 4 places a year",
+     "Brands itself as ambitious, collaborative and 'refreshingly human'"
+    ],
+    "recent": [
+     {
+      "text": "Apr 2026: advised Bridgepoint-backed Prescient on acquiring London consultancy Dolon",
+      "url": "https://www.footanstey.com/sectors/private-equity/recent-corporate-deals/"
+     },
+     {
+      "text": "May 2026: advised Certek Group on UK acquisitions and securing £170m for international expansion",
+      "url": "https://www.footanstey.com/sectors/private-equity/recent-corporate-deals/"
+     }
+    ],
+    "events": [
+     {
+      "name": "Virtual Work Experience for Sixth Formers (apply by 12 Feb 2027)",
+      "date": "2027-02-15",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/foot-anstey-solicitor-apprenticeship/"
+     }
+    ],
+    "tips": "Each application is read individually and grades aren't the only factor, so use your own voice. Its PE focus fits an M&A/PE interest well.",
+    "links": [
+     {
+      "label": "Legal Cheek Foot Anstey solicitor apprenticeship profile",
+      "url": "https://www.legalcheek.com/solicitor-apprenticeship/foot-anstey-solicitor-apprenticeship/"
+     },
+     {
+      "label": "Foot Anstey early careers",
+      "url": "https://www.footanstey.com/careers/early-careers/vacation-schemes/"
+     },
+     {
+      "label": "Foot Anstey private equity deals",
+      "url": "https://www.footanstey.com/sectors/private-equity/recent-corporate-deals/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "brabners",
+   "name": "Brabners",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Liverpool, Manchester (Leeds, Lancaster in 2026 listing)",
+   "cities": [
+    "Manchester",
+    "Leeds",
+    "Liverpool",
+    "Lancaster"
+   ],
+   "places": "Not disclosed",
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": "2026-12-19",
+   "trainingProvider": null,
+   "notes": "Years 1-2 paralegal apprenticeship, review, then solicitor apprenticeship",
+   "applyUrl": "https://www.brabners.com/early-law-careers-opportunities",
+   "prep": {
+    "status_note": "Closes 19 Dec 2026 (15 days away). Paralegal-first route: solicitor apprenticeship starts year 3, subject to review. Northern offices; relocation needed.",
+    "process": [
+     "Online application (Candidats portal)",
+     "Situational judgement test",
+     "Assessment day"
+    ],
+    "tests": "Situational judgement test",
+    "requirements": "Three A-levels at BCC (predicted or achieved); five GCSEs at 4/C+ incl. English and Maths. For those who haven't attended university.",
+    "salary": "Not published; firm says pay is benchmarked to market. 25 days' leave rising to 32, private medical.",
+    "questions": [],
+    "why_firm": [
+     "Paralegal apprenticeship years 1-2, then solicitor apprenticeship; join trainee cohort for final two years, rotating to see at least five areas of law",
+     "Large corporate team ranked top tier by Legal 500; advised on £762.3m of deals May 2025-Apr 2026",
+     "Certified B Corp and independent, purpose-led firm; offices Liverpool, Manchester, Leeds, Lancashire, London",
+     "Legal Cheek notes a reputation for being supportive and 'nice'"
+    ],
+    "recent": [
+     {
+      "text": "May 2026: completed its tenth acquisition for Zetland Capital-backed Happy Days Nurseries",
+      "url": "https://www.brabners.com/insights/case-studies/brabners-corporate-team-completes-tenth-transaction-for-happy-days-nurseries"
+     },
+     {
+      "text": "2026: corporate team deal value rose to £762.3m in 12 months to April 2026",
+      "url": "https://www.legalfutures.co.uk/associate-news/brabners-welcomes-new-head-of-corporate-for-next-phase-of-team-growth"
+     }
+    ],
+    "events": [],
+    "tips": "Practise SJTs beforehand. Progression to the solicitor stage is reviewed at end of year two, so show long-term commitment.",
+    "links": [
+     {
+      "label": "AllAboutLaw Brabners Legal Apprenticeship 2027",
+      "url": "https://www.allaboutlaw.co.uk/law-jobs/job/2610141407/law-apprenticeships-legal-apprenticeship-2027"
+     },
+     {
+      "label": "Legal 500 Future Lawyers Brabners profile",
+      "url": "https://www.legal500.com/future-lawyers/?p=13842"
+     },
+     {
+      "label": "LawCareers.Net Brabners profile",
+      "url": "https://www.lawcareers.net/Solicitors/Brabners-LLP"
+     }
+    ]
+   }
+  },
+  {
+   "id": "slaughter-and-may",
+   "name": "Slaughter and May",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": null,
+   "salaryText": "£28,000 (2025 figure)",
+   "salaryYear1Gbp": 28000,
+   "opens": "2026-10-12",
+   "deadline": "2027-01-06",
+   "trainingProvider": "BPP University",
+   "notes": "Launched 2025; six-year programme",
+   "applyUrl": "https://www.slaughterandmay.com/careers/early-careers/solicitor-apprenticeship-programme/",
+   "prep": {
+    "status_note": "Confirmed open for Sept 2027; closes 6 Jan 2027. Firm page gives 12 Oct 2026 as opening date but also states applications are open. Must be free for interviews 8 Mar - 2 Apr 2027.",
+    "process": [
+     "Online application + CV (max 2 pages)",
+     "Situational judgement test (within 2 days)",
+     "Optional pre-interview insight event (early March)",
+     "Interview day: written exercise, partner interview with article discussion, HR interview (8 Mar - 2 Apr 2027)"
+    ],
+    "tests": "Untimed situational judgement test, 15 scenarios, ~30-45 mins, no legal knowledge needed",
+    "requirements": "AAB at A level (predicted or achieved); 7 GCSEs at grade 6+ incl. English and Maths; must not have completed an undergraduate degree; right to work in UK; extenuating circumstances considered",
+    "salary": "£32,000 in year 1, rising annually; £3,000 sign-on bonus; optional £3,000 interest-free loan; study fees paid",
+    "questions": [
+     "Why are you interested in becoming a Solicitor Apprentice at Slaughter and May? (500 words)"
+    ],
+    "why_firm": [
+     "Elite public M&A and corporate practice; advises on more £500m+ UK takeovers than any other firm over the last decade (firm claim)",
+     "No billing or time targets, which the firm says supports collaboration and teamwork",
+     "Annual rotations for 4 years through practices incl. Corporate & M&A, Financing, Competition, Tax; then trainee-style seats; possible UK/international secondments",
+     "BPP University day release for LLB and SQE; sit with knowledge lawyers in years 1-2, fee earners from year 3"
+    ],
+    "recent": [
+     {
+      "text": "Advising NatWest on £2.7bn acquisition of Evelyn Partners from Permira and Warburg Pincus (2026)",
+      "url": "https://www.slaughterandmay.com/recent-work/natwest-on-its-acquisition-of-evelyn-partners/"
+     },
+     {
+      "text": "Acted for target Intertek on EQT's £10.9bn takeover, opposite Freshfields (June 2026)",
+      "url": "https://www.globallegalpost.com/news/freshfields-slaughters-score-lead-roles-on-eqts-ps11bn-intertek-takeover-334859098"
+     }
+    ],
+    "events": [
+     {
+      "name": "Virtual Solicitor Apprenticeship Application Q&A",
+      "date": "2026-12-10",
+      "url": "https://www.slaughterandmay.com/careers/early-careers/solicitor-apprenticeship-programme-virtual-event-series/"
+     }
+    ],
+    "tips": "The 500-word answer should show you understand the apprentice role, commercial law and the firm specifically; the firm warns against pasting AI-written text (use AI only to brainstorm or proofread). Prep for the partner interview by reading business news, as you discuss an article.",
+    "links": [
+     {
+      "label": "Firm apprenticeship page",
+      "url": "https://www.slaughterandmay.com/careers/early-careers/solicitor-apprenticeship-programme/"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=211209"
+     },
+     {
+      "label": "Bright Network 2027 listing",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/slaughter-and-may/solicitor-apprenticeship-programme-2027"
+     },
+     {
+      "label": "Explore Law virtual insight (Forage)",
+      "url": "https://www.theforage.com/simulations/slaughter-may/explore-law-beu6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mishcon-de-reya",
+   "name": "Mishcon de Reya",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": null,
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": "2026-09-28",
+   "deadline": "2026-11-27",
+   "trainingProvider": "University of Law",
+   "notes": "Six-year programme; not open to graduates",
+   "applyUrl": "https://www.mishcon.com/careers/solicitor-apprenticeship-programme",
+   "prep": null
+  },
+  {
+   "id": "irwin-mitchell",
+   "name": "Irwin Mitchell",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Opening soon",
+   "officesText": "Varies by team (2026: Birmingham, Reading)",
+   "cities": [
+    "Birmingham",
+    "Reading"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": "2027-01-25",
+   "deadline": "2027-02-18",
+   "trainingProvider": null,
+   "notes": "Apprentices stay in one team for the whole programme",
+   "applyUrl": "https://www.irwinmitchell.com/recruitment/apprenticeships/solicitor-apprenticeship",
+   "prep": {
+    "status_note": "Window is short: 25 Jan to 18 Feb 2027. Vacancies are team- and office-specific (2026 roles were Birmingham/Reading), so check which teams/locations are listed when it opens; no Essex office confirmed.",
+    "process": [
+     "Registration form (blind screening)",
+     "Cappfinity strengths-based online assessment incl. recorded video questions (within 7 days, about 2 hrs)",
+     "In-person assessment centre (Apr/May 2027)",
+     "Offer"
+    ],
+    "tests": "Cappfinity strengths-based assessment with video interview (30 sec prep, 2 min answer); practise on Cappfinity Preparation Hub",
+    "requirements": "Strong academics required but 2027 grade minimums not published. Not open to anyone who already holds a degree.",
+    "salary": "£24,479 in the 2026 intake listing; reviewed each July. 2027 figure not yet published.",
+    "questions": [],
+    "why_firm": [
+     "Apprentices stay in one business area for the whole programme to become specialists (some exposure elsewhere possible)",
+     "Six-year Level 7 programme; one of the UK's largest full-service firms, 24 offices, founded 1912",
+     "Shifting toward higher-value complex work and mid-market corporates; international revenue more than doubled",
+     "Values-led culture and inclusive recruitment (blind screening, strengths focus over experience)"
+    ],
+    "recent": [
+     {
+      "text": "Aug 2026: revenue up 6.4% to £337.5m; international revenue more than doubled to £35.4m",
+      "url": "https://www.irwinmitchell.com/news-and-insights/newsandmedia/2026/august/irwin-mitchell-financial-results-fy26"
+     },
+     {
+      "text": "Oct 2026: named UK's fourth largest litigation practice",
+      "url": "https://www.irwinmitchell.com/news-and-insights/newsandmedia/2026/oct/uks-fourth-largest-litigation-practice"
+     }
+    ],
+    "events": [],
+    "tips": "Research the specific team you apply to (senior people, case types, recent wins). In video answers focus on what you would do going forward rather than listing past examples; use AI only as a resource.",
+    "links": [
+     {
+      "label": "Early careers recruitment process (2027 dates)",
+      "url": "https://www.irwinmitchell.com/recruitment/early-careers/our-recruitment-process"
+     },
+     {
+      "label": "gov.uk 2026 Solicitor Apprenticeship listing (for salary/format reference)",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000010132"
+     },
+     {
+      "label": "Example vacancy description (Public Law & Human Rights)",
+      "url": "https://careers.irwinmitchell.com/jobs/vacancy/level-7-solicitor-apprenticeship-public-law--human-rights-5920-birmingham/5935/description"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kennedys",
+   "name": "Kennedys",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Open",
+   "officesText": "Chelmsford (2027 role); Birmingham historically",
+   "cities": [
+    "Birmingham",
+    "Chelmsford"
+   ],
+   "places": null,
+   "salaryText": "Not disclosed",
+   "salaryYear1Gbp": null,
+   "opens": "2026-09-01",
+   "deadline": "2027-02-26",
+   "trainingProvider": null,
+   "notes": "Chelmsford Property, Energy & Construction role; needs 120 UCAS points. Older Birmingham route started with 2-year paralegal apprenticeship",
+   "applyUrl": "https://www.allaboutlaw.co.uk/law-jobs/job/2611251435/law-apprenticeships-chelmsford-solicitor-apprenticeship-2027-property-energy-construction-",
+   "prep": {
+    "status_note": "Chelmsford 2027 role confirmed open, closes 11:59pm 26 Feb 2027 (about 20 miles from Southend). Structure details conflict: Legal Cheek describes 2 yrs paralegal + 5 yrs solicitor apprentice, Chelmsford listing says qualify about 6 years after school. Other 2027 Kennedys listings are graduate-only apprenticeships.",
+    "process": [
+     "Online application",
+     "Interview",
+     "Assessment day"
+    ],
+    "tests": "",
+    "requirements": "A-levels or equivalent with at least 120 UCAS points (Legal Cheek says BBB); five GCSEs at 4+ incl. English and Maths. No immigration sponsorship.",
+    "salary": "Legal Cheek: £25,000 yr 1 outside London (£27,000 London); later years undisclosed. Chelmsford listing says not disclosed.",
+    "questions": [],
+    "why_firm": [
+     "Chelmsford role sits in the Property, Energy & Construction team: defending high-value, technical, often international insurance claims for insurers of multinationals",
+     "Specialist model: apprentices join one practice group and build depth there rather than rotating",
+     "Fully funded LLB + SQE with BPP; supervisor at Kennedys plus BPP tutor and skills coach",
+     "Global litigation/insurance firm on 12 straight years of growth; little M&A/PE, so frame interest around disputes and commercial risk"
+    ],
+    "recent": [
+     {
+      "text": "Record £457m revenue for FY to Mar 2026 (+9.1%), with North America +22.5%; Middle East conflict claims a growth driver",
+      "url": "https://www.cityam.com/?p=2432393"
+     },
+     {
+      "text": "Nov 2026: opened in Dallas by hiring a 14-lawyer aviation team",
+      "url": "https://www.globallegalpost.com/law-firms/kennedys-1742405225/news"
+     }
+    ],
+    "events": [
+     {
+      "name": "Legal Cheek sixth-former insight session (Kennedys attending)",
+      "date": "2027-01-14",
+      "url": "https://www.legalcheek.com/?p=199725"
+     }
+    ],
+    "tips": "Apprentices advise learning each firm's (often complicated) process, practising interviews beforehand and being yourself across application, interview and assessment day.",
+    "links": [
+     {
+      "label": "TargetJobs: Chelmsford 2027 Property, Energy & Construction Solicitor Apprenticeship",
+      "url": "https://targetjobs.co.uk/jobs/chelmsford-2027-property-energy-construction-solicitor-apprenticeship-258847"
+     },
+     {
+      "label": "Legal Cheek apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=199725"
+     },
+     {
+      "label": "Legal 500 Future Lawyers apprentice profile",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/kennedys/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "michelmores",
+   "name": "Michelmores",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Closed",
+   "officesText": "Exeter, Bristol",
+   "cities": [
+    "Bristol",
+    "Exeter"
+   ],
+   "places": "4",
+   "salaryText": "Real Living Wage, rising to trainee pay",
+   "salaryYear1Gbp": null,
+   "opens": "2026-08-17",
+   "deadline": "2026-11-05",
+   "trainingProvider": "University of Law",
+   "notes": null,
+   "applyUrl": "https://michelmores.com/careers/school-leaver-legal-apprenticeship",
+   "prep": null
+  },
+  {
+   "id": "broadfield",
+   "name": "Broadfield",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "Unknown",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "Formerly BDB Pitmans; 2026 round closed 15 Feb 2026, 2027 dates not yet published",
+   "applyUrl": "https://www.lawcareers.net/Starting-Out/Law-Apprenticeships-Guide/LegalApprenticeshipVacancies/10-02-2026-991-Broadfield-London-Solicitor-Apprenticeship",
+   "prep": {
+    "status_note": "2027 window NOT YET CONFIRMED: last cycle closed 15 Feb 2026 (assessment centre April). Expect a similar Jan-Feb 2027 deadline (inference) — watch Uptree/LawCareers.Net.",
+    "process": [
+     "Online application with essay-style questions",
+     "Pre-recorded video interview",
+     "In-person assessment centre (early April)"
+    ],
+    "tests": "",
+    "requirements": "Minimum CCC at A-level (or 98 UCAS points, levy-eligible qualification) and five GCSEs at grade 4+ incl. English and Maths. London.",
+    "salary": "Not published.",
+    "questions": [
+     "Why do you want to become a solicitor, and what motivates you? (career motivation)",
+     "Why Broadfield?",
+     "Evidence of achievement (not necessarily academic)"
+    ],
+    "why_firm": [
+     "Formerly BDB Pitmans; relaunched 2024 as mid-market international firm partnered with Alvarez & Marsal's SHP Legal Services — tech/ops-driven model with transparent pricing",
+     "Active mid-market corporate M&A (e.g. Claranet/Six Degrees, Premier Marinas/Boatfolk) and growing funds and energy practices; offices in London, NY, Hong Kong",
+     "Four days work, one day University of Law LLB then SQE; all fees covered"
+    ],
+    "recent": [
+     {
+      "text": "Hired corporate partners from Sidley and Cooley for its New York practice (May 2026)",
+      "url": "https://www.law360.co.uk/articles/2474876"
+     },
+     {
+      "text": "Expanding energy practice as it reshapes the former BDB Pitmans (Mar 2026)",
+      "url": "https://www.thelawyer.com/beyond-the-bubble-broadfield-reshapes/"
+     }
+    ],
+    "events": [],
+    "tips": "Firm warns that applications relying heavily on AI score poorly — write motivation answers personally.",
+    "links": [
+     {
+      "label": "Uptree apprenticeship listing",
+      "url": "https://uptree.co/opportunities/bdb-pitmans/2141263550/"
+     },
+     {
+      "label": "Uptree application masterclass",
+      "url": "https://uptree.co/events/bdb-pitmans/560067405/"
+     },
+     {
+      "label": "Legal Cheek firm profile",
+      "url": "https://www.legalcheek.com/firm/broadfield/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lewis-silkin",
+   "name": "Lewis Silkin",
+   "pepGbp": null,
+   "scheme": "Yes",
+   "status2027": "No 2027 intake",
+   "officesText": "London",
+   "cities": [
+    "London"
+   ],
+   "places": "2",
+   "salaryText": "£27,000 (2026 intake)",
+   "salaryYear1Gbp": 27000,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "BPP",
+   "notes": "Recruits every other year; 2026 intake recruited autumn 2025, so likely no 2027 intake (unverified)",
+   "applyUrl": "https://www.lewissilkin.com/life-at-ls/careers/solicitor-apprentices",
+   "prep": {
+    "status_note": "NO September 2027 intake. The firm recruits every two years; next intake is September 2028, with applications opening around September 2027. Only relevant if he would take a gap year.",
+    "process": [
+     "Application form",
+     "Virtual assessment / pre-selection exercises",
+     "Assessment day"
+    ],
+    "tests": "",
+    "requirements": "Training provider requires three A-levels totalling 128 UCAS points (from 2026 FAQ).",
+    "salary": "2026 intake: £27,000 (London).",
+    "questions": [
+     "Why you want to be a commercial solicitor",
+     "Why you want to train at Lewis Silkin"
+    ],
+    "why_firm": [
+     "Top-tier for employment, media and tech; Legal 500 Tier 1 for smaller M&A (£10m-£100m)",
+     "Two apprentices every other year in London; four days working, one day studying (LLB + SQE)",
+     "Ethos of 'bravery and kindness'; high employee-satisfaction rankings",
+     "Runs four-day sixth-form placements in London"
+    ],
+    "recent": [
+     {
+      "text": "Nov 2026: advised Next 15 Group on £70.4m sale of Marker Collective to Avenir Global",
+      "url": "https://www.lewissilkin.com/news/2025/05/30/mixed-views-on-flexibility-rules-as-workers-say-code-is-toothless?page=580"
+     },
+     {
+      "text": "Sep 2026: advised JKR on investment from PE firm Breakwater Management",
+      "url": "https://www.lewissilkin.com/news/2026/09/10/lewis-silkin-advised-jkr-on-investment-from-breakwater-management"
+     }
+    ],
+    "events": [],
+    "tips": "Answers should clearly say why commercial law and why Lewis Silkin in particular.",
+    "links": [
+     {
+      "label": "LawCareers.Net Lewis Silkin profile",
+      "url": "https://www.lawcareers.net/Solicitors/Detail.aspx?r=2268"
+     },
+     {
+      "label": "AllAboutLaw Lewis Silkin FAQs",
+      "url": "https://www.allaboutlaw.co.uk/lewis-silkin/faqs"
+     },
+     {
+      "label": "TargetJobs 2026 apprenticeship listing (expired)",
+      "url": "https://targetjobs.co.uk/jobs/solicitor-apprenticeship-193980"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hill-dickinson",
+   "name": "Hill Dickinson",
+   "pepGbp": null,
+   "scheme": "Other",
+   "status2027": "Opening soon",
+   "officesText": "Liverpool, Manchester, Leeds, London",
+   "cities": [
+    "London",
+    "Manchester",
+    "Leeds",
+    "Liverpool"
+   ],
+   "places": null,
+   "salaryText": "£23,500 (paralegal apprentice)",
+   "salaryYear1Gbp": 23500,
+   "opens": "2027-01-05",
+   "deadline": "2027-02-28",
+   "trainingProvider": null,
+   "notes": "Paralegal apprenticeship with option to progress to solicitor apprenticeship",
+   "applyUrl": "https://careers.hilldickinson.com/early-careers/apprenticeships",
+   "prep": {
+    "status_note": "Paralegal-first route. 2027 roles announced before applications open on 5 Jan 2027; window closes 28 Feb 2027.",
+    "process": [
+     "Online application",
+     "Further stages not published"
+    ],
+    "tests": "",
+    "requirements": "Five GCSEs at 4/C+; 96 UCAS predicted/achieved; under 22 (or under 25 with EHC plan/care experience); not on another degree or apprenticeship; UK resident for 3 years with right to work.",
+    "salary": "2026 Corporate & Commercial paralegal apprentice: £23,500. 2027 figures not yet published.",
+    "questions": [],
+    "why_firm": [
+     "Two-year paralegal apprenticeship (Level 4 Cert HE) in one practice area, then option of solicitor apprenticeship; Corporate & Commercial roles offered in 2026",
+     "Corporate team on AIM fundraises, PE-backed deals and takeovers; recently hired Leeds PE partners",
+     "Veteran apprenticeship employer; first solicitor apprentices have qualified",
+     "Offices Liverpool, Manchester, Leeds, London, Birmingham"
+    ],
+    "recent": [
+     {
+      "text": "2026: hired corporate partners in Leeds incl. a PE specialist (ex-Dechert), part of 10+ partner hires",
+      "url": "https://www.hilldickinson.com/our-view/news/lateral-hire-programme-continues-with-leeds-corporate-partners/"
+     },
+     {
+      "text": "Jul 2026: advised nominated adviser and brokers on Helix Exploration's £17.6m fundraise",
+      "url": "https://globallegalchronicle.com/tag/natalia-fryda/"
+     }
+    ],
+    "events": [
+     {
+      "name": "Apprenticeship open evening (virtual); register by 10 Jan 2027",
+      "date": "2027-01-10",
+      "url": "https://careers.hilldickinson.com/early-careers"
+     }
+    ],
+    "tips": "Research the firm before applying. When roles are announced, target the Corporate & Commercial paralegal role if offered.",
+    "links": [
+     {
+      "label": "Hill Dickinson early careers key dates",
+      "url": "https://careers.hilldickinson.com/early-careers"
+     },
+     {
+      "label": "Legal Cheek Hill Dickinson solicitor apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=198963"
+     },
+     {
+      "label": "Legal 500 Future Lawyers apprentice profile",
+      "url": "https://www.legal500.com/future-lawyers/apprentice_profiles/hill-dickinson-llp"
+     },
+     {
+      "label": "2026 gov.uk listing: Paralegal Apprentice, Corporate & Commercial",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000010548"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gateley",
+   "name": "Gateley",
+   "pepGbp": null,
+   "scheme": "Other",
+   "status2027": "Unknown",
+   "officesText": "Various",
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": "University of Law",
+   "notes": "Two-year paralegal apprenticeship; progression to solicitor apprenticeship subject to assessment",
+   "applyUrl": "https://gateleyplc.com/careers/early-careers/apprentices",
+   "prep": {
+    "status_note": "No direct school-leaver solicitor apprenticeship. Its 'Graduate-Level Solicitor Apprenticeship' (deadline 8 Jan 2027) is for graduates only. School leavers start on the paralegal apprenticeship (2026 listing closed 31 Mar 2026); 2027 dates not yet published.",
+    "process": [],
+    "tests": "",
+    "requirements": "",
+    "salary": "",
+    "questions": [],
+    "why_firm": [
+     "Two-year paralegal apprenticeship with University of Law, then possible move to solicitor apprenticeship (first apprentice made this switch in 2019)",
+     "First full-service UK law firm to list on the stock market (2015); now a legal and professional services group",
+     "Values include Ambitious for Success, Forward Thinking, Room to Breathe and Trusted to Do",
+     "Strong regional corporate, insolvency and property work; Birmingham HQ"
+    ],
+    "recent": [
+     {
+      "text": "Jul 2026: record FY26 revenue of £194.3m (+8.2%); CEO Rod Waldie stepped back and dividend reset",
+      "url": "https://gateleyplc.com/insight/market-announcements/audited-results-for-the-year-ended-30-april-2026/"
+     }
+    ],
+    "events": [],
+    "tips": "",
+    "links": [
+     {
+      "label": "Legal Cheek Gateley solicitor apprenticeship profile",
+      "url": "https://www.legalcheek.com/?p=201462"
+     },
+     {
+      "label": "2026 gov.uk listing: Gateley Paralegal Apprentice (Birmingham)",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000018641"
+     },
+     {
+      "label": "Gateley early careers",
+      "url": "https://gateleyplc.com/careers/early-careers"
+     }
+    ]
+   }
+  },
+  {
+   "id": "morgan-lewis",
+   "name": "Morgan Lewis",
+   "pepGbp": null,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "London training contract only",
+   "applyUrl": null,
+   "prep": null
+  },
+  {
+   "id": "haynes-boone",
+   "name": "Haynes Boone",
+   "pepGbp": null,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "London training contract only (3 places)",
+   "applyUrl": null,
+   "prep": null
+  },
+  {
+   "id": "marriott-harrison",
+   "name": "Marriott Harrison",
+   "pepGbp": null,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Vacation scheme to training contract only",
+   "applyUrl": null,
+   "prep": null
+  },
+  {
+   "id": "harbottle-lewis",
+   "name": "Harbottle & Lewis",
+   "pepGbp": null,
+   "scheme": "No",
+   "status2027": null,
+   "officesText": null,
+   "cities": [],
+   "places": null,
+   "salaryText": null,
+   "salaryYear1Gbp": null,
+   "opens": null,
+   "deadline": null,
+   "trainingProvider": null,
+   "notes": "Training contract only; business-services apprenticeships",
+   "applyUrl": null,
+   "prep": null
+  }
+ ]
+}

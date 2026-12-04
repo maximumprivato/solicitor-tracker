@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour tokens as RGB triplets so Tailwind opacity modifiers work.
+   Brief palette, plus darker "-text" variants where the brief colour fails
+   WCAG AA (4.5:1) for small text on white: vermilion #FF4A1C is 3.3:1, so
+   small vermilion text uses #C2310B (5.6:1); amber #B06A00 is 4.3:1, so
+   small amber text uses #8A5300 (5.6:1). Large numbers keep #FF4A1C. */
+:root {
+  --bg: 255 255 255;
+  --ink: 20 17 15;           /* #14110F */
+  --muted: 109 101 96;       /* #6D6560 — 5.6:1 on white */
+  --line: 230 225 221;       /* #E6E1DD */
+  --soft: 246 243 241;       /* #F6F3F1 */
+  --accent: 255 74 28;       /* #FF4A1C */
+  --accent-text: 194 49 11;  /* #C2310B */
+  --accent-tint: 255 236 229;
+  --success: 29 122 70;      /* #1D7A46 */
+  --success-tint: 231 243 236;
+  --danger: 179 38 30;       /* #B3261E */
+  --danger-tint: 251 234 233;
+  --warning: 176 106 0;      /* #B06A00 */
+  --warning-text: 138 83 0;  /* #8A5300 */
+  --warning-tint: 251 241 226;
+  --info: 37 84 160;
+  --info-tint: 232 239 250;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 18 13 11;            /* #120D0B */
+  --ink: 243 236 232;        /* #F3ECE8 */
+  --muted: 170 159 153;      /* 7:1 on bg */
+  --line: 52 44 40;
+  --soft: 30 24 21;
+  --accent: 255 74 28;
+  --accent-text: 255 112 77; /* lighter for small text on dark */
+  --accent-tint: 58 24 15;
+  --success: 92 199 138;
+  --success-tint: 20 44 31;
+  --danger: 244 128 120;
+  --danger-tint: 56 22 20;
+  --warning: 232 165 72;
+  --warning-text: 236 178 98;
+  --warning-tint: 50 35 14;
+  --info: 140 176 238;
+  --info-tint: 22 32 52;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible {
+    outline: 2px solid rgb(var(--ink));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection { background: rgb(var(--accent) / 0.25); }
+}
+
+@layer components {
+  /* Editorial section rule: a 3px ink line above major sections */
+  .section-rule { @apply border-t-3 border-ink pt-3; }
+  .tnum { font-variant-numeric: tabular-nums; }
+  .display-xl { @apply font-display font-extrabold leading-none tracking-tight; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
