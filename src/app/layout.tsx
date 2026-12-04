@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   title: { default: 'Solicitor Apprenticeship Tracker', template: '%s · Apprentice Tracker' },
   description: 'Track Level 7 solicitor apprenticeship applications: deadlines, progress and prep.',
   robots: { index: false, follow: false },
+  applicationName: 'Tracker',
+  appleWebApp: { capable: true, title: 'Tracker', statusBarStyle: 'default' },
+  icons: { icon: '/icon-192.png', apple: '/apple-touch-icon.png' },
 };
 
 export const viewport: Viewport = {
