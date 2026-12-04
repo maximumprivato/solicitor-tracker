@@ -1,14 +1,24 @@
 import type { ReactNode } from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Instrument_Sans, Sofia_Sans_Condensed } from 'next/font/google';
+import localFont from 'next/font/local';
 import { ProgressProvider } from '@/lib/store/provider';
 import { AppShell } from '@/components/shell/AppShell';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { Toaster } from '@/components/ui/sonner';
 import './globals.css';
 
-const display = Sofia_Sans_Condensed({ subsets: ['latin'], weight: ['800'], variable: '--font-display', display: 'swap' });
-const body = Instrument_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-body', display: 'swap' });
+// Fonts are stored in the project (SIL Open Font Licence, see src/fonts) so builds
+// never depend on downloading them from Google Fonts.
+const display = localFont({ src: '../fonts/SofiaSansCondensed-800.woff2', weight: '800', variable: '--font-display', display: 'swap' });
+const body = localFont({
+  src: [
+    { path: '../fonts/InstrumentSans-400.woff2', weight: '400' },
+    { path: '../fonts/InstrumentSans-500.woff2', weight: '500' },
+    { path: '../fonts/InstrumentSans-600.woff2', weight: '600' },
+  ],
+  variable: '--font-body',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: { default: 'Solicitor Apprenticeship Tracker', template: '%s · Apprentice Tracker' },
