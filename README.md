@@ -57,15 +57,16 @@ Never put the **service_role** key in a variable starting with `NEXT_PUBLIC_`: t
    - **Redirect URLs**: add `http://localhost:3000/auth/callback` and, later, `https://YOUR-APP.vercel.app/auth/callback`
 2. Email sign-in is on by default (**Authentication → Providers → Email**). Supabase's built-in email sender is rate-limited to a few emails an hour, which is fine for one person. For more, add your own SMTP under **Authentication → Emails → SMTP settings**.
 
-### 2.4b Show a sign-in code in the email (needed for the iPhone home-screen app)
+### 2.4b Signing in to the iPhone home-screen app
 
-On iPhone, a link in an email opens in Safari, which keeps a separate sign-in from the home-screen app. So the app also accepts the code from the email. Add the code to the emails:
+On iPhone, a link in an email opens in Safari, which keeps a separate sign-in from the app added to the home screen. So the app also has password sign-in: sign in once with an email link (in Safari or on a laptop), go to **Settings → Account**, set a password, then in the home-screen app choose **Sign in with a password**. No Supabase changes are needed (email + password is on by default).
 
-1. Supabase → **Authentication → Emails → Templates**.
-2. In **Magic Link** and in **Confirm signup**, add this line to the message body and click **Save**:
-   `<p>Or enter this code in the app: <strong>{{ .Token }}</strong></p>`
+(If you set up your own email sender under **Authentication → Emails → SMTP**, you can also add `{{ .Token }}` to the Magic Link template and type the code into the app instead.)
 
 ### 2.5 Google sign-in (optional)
+
+The Google button is hidden until you set `NEXT_PUBLIC_ENABLE_GOOGLE=1` in Vercel (after the steps below).
+
 
 1. In [Google Cloud Console](https://console.cloud.google.com/) create a project, then **APIs & Services → OAuth consent screen** (External, add your email as a test user).
 2. **Credentials → Create credentials → OAuth client ID → Web application**. Under **Authorised redirect URIs** paste the callback URL shown in Supabase at **Authentication → Providers → Google** (it looks like `https://YOUR-REF.supabase.co/auth/v1/callback`).

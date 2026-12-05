@@ -12,6 +12,7 @@ import { supabaseConfigured } from '@/lib/supabase/client';
 import { todayLondon } from '@/lib/dates';
 import { uuid } from '@/lib/utils';
 import { Chip } from './FilterBar';
+import { SetPasswordForm } from './SetPasswordForm';
 import { PageTitle, Section } from './Section';
 import { AuthDialog } from './shell/AuthDialog';
 import {
@@ -92,6 +93,7 @@ export function Settings() {
                 </p>
               </div>
             )}
+            <SetPasswordForm />
             <div className="flex flex-wrap gap-2">
               <Button variant="outline" onClick={() => void signOut()}>
                 <LogOut aria-hidden />
