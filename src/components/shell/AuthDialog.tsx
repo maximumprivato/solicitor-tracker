@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { Mail } from 'lucide-react';
-import { signInWithEmail, signInWithGoogle } from '@/lib/auth';
+import { signInWithEmail, signInWithGoogle, verifyEmailCode } from '@/lib/auth';
 import { supabaseConfigured } from '@/lib/supabase/client';
 import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '../ui/dialog';
@@ -11,6 +11,7 @@ import { Input, Label } from '../ui/input';
 export function AuthDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o: boolean) => void }) {
   const [email, setEmail] = useState('');
   const [sent, setSent] = useState(false);
+  const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -31,6 +32,7 @@ export function AuthDialog({ open, onOpenChange }: { open: boolean; onOpenChange
         onOpenChange(o);
         if (!o) {
           setSent(false);
+          setCode('');
           setError(null);
         }
       }}
@@ -45,9 +47,49 @@ export function AuthDialog({ open, onOpenChange }: { open: boolean; onOpenChange
             Accounts aren&apos;t switched on for this copy of the app yet (no Supabase keys). Everything still works and is saved on this device. The README explains how to turn on sign-in.
           </p>
         ) : sent ? (
-          <div className="rounded-lg bg-soft p-4">
-            <p className="font-semibold">Check your inbox</p>
-            <p className="mt-1 text-[15px]">We sent a sign-in link to {email}. Open it on this device or any other: you&apos;ll be signed in there.</p>
+          <div className="flex flex-col gap-4">
+            <div className="rounded-lg bg-soft p-4">
+              <p className="font-semibold">Check your inbox</p>
+              <p className="mt-1 text-[15px]">
+                We emailed {email}. Type the code from the email below to sign in here. (Tapping the link signs in whichever browser it opens in, which on iPhone is Safari, not the home-screen app.)
+              </p>
+            </div>
+            <form
+              className="flex flex-col gap-2"
+              onSubmit={async (e) => {
+                e.preventDefault();
+                setBusy(true);
+                setError(null);
+                const { error } = await verifyEmailCode(email.trim(), code.trim());
+                setBusy(false);
+                if (error) setError(error);
+                else onOpenChange(false);
+              }}
+            >
+              <Label htmlFor="auth-code">Code from the email</Label>
+              <Input
+                id="auth-code"
+                inputMode="numeric"
+                autoComplete="one-time-code"
+                pattern="[0-9]*"
+                maxLength={10}
+                value={code}
+                onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
+                placeholder="123456"
+                className="tnum text-lg tracking-[0.3em]"
+              />
+              <Button type="submit" variant="primary" disabled={busy || code.length < 6}>
+                {busy ? 'Checking…' : 'Sign in'}
+              </Button>
+            </form>
+            <button type="button" className="self-start text-sm underline underline-offset-2" onClick={() => { setSent(false); setCode(''); setError(null); }}>
+              Use a different email or send again
+            </button>
+            {error && (
+              <p role="alert" className="text-[15px] text-danger">
+                {error}
+              </p>
+            )}
           </div>
         ) : (
           <div className="flex flex-col gap-4">
@@ -56,7 +98,7 @@ export function AuthDialog({ open, onOpenChange }: { open: boolean; onOpenChange
               <Input id="auth-email" type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
               <Button type="submit" variant="primary" disabled={busy || !email.includes('@')}>
                 <Mail aria-hidden />
-                {busy ? 'Sending…' : 'Email me a sign-in link'}
+                {busy ? 'Sending…' : 'Email me a sign-in code'}
               </Button>
             </form>
             <div className="flex items-center gap-3 text-sm text-muted">

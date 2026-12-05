@@ -13,6 +13,20 @@ export async function signInWithEmail(email: string): Promise<{ error: string | 
   return { error: error?.message ?? null };
 }
 
+/**
+ * Sign in with the code from the email instead of the link. Needed for the
+ * iPhone home-screen app: links in emails open in Safari, which keeps a
+ * separate sign-in from the home-screen app.
+ */
+export async function verifyEmailCode(email: string, code: string): Promise<{ error: string | null }> {
+  const sb = await getSupabase();
+  if (!sb) return { error: 'Accounts are not set up on this deployment yet.' };
+  const { error } = await sb.auth.verifyOtp({ email, token: code, type: 'email' });
+  if (!error) return { error: null };
+  if (/expired|invalid/i.test(error.message)) return { error: 'That code is wrong or has expired. Check the newest email, or send a new one.' };
+  return { error: error.message };
+}
+
 export async function signInWithGoogle(): Promise<{ error: string | null }> {
   const sb = await getSupabase();
   if (!sb) return { error: 'Accounts are not set up on this deployment yet.' };
